@@ -19,15 +19,15 @@
     --InkInverse: #0b1220;
     --InkWhite: #ffffff;
 
-    --AccentBlue: #4a91df;
-    --AccentBright: #74adeb;
-    --AccentDeep: #245faa;
-    --AccentSoft: rgb(74 145 223 / 0.14);
+    --AccentBlue: #a78bfa;
+    --AccentBright: #c4b5fd;
+    --AccentDeep: #6d4fd6;
+    --AccentSoft: rgb(167 139 250 / 0.14);
 
     --LightSurface: #ffffff;
     --LightInk: #1f2731;
     --LightMuted: #6d737c;
-    --LightAccent: #3f78a8;
+    --LightAccent: #6d4fd6;
     --LightBorder: rgb(16 34 58 / 0.1);
 
     --SkyInk: #f2f9ff;
@@ -38,7 +38,7 @@
     --DangerRed: #ef7a7a;
     --WarningAmber: #e3b363;
 
-    --SeriesHaze: #4a91df;
+    --SeriesHaze: #a78bfa;
     --SeriesVolt: #bd8eae;
     --SeriesSynapse: #60a990;
     --SeriesPotassium: #9c8cce;

@@ -1,4 +1,6 @@
 .Community {
+    position: relative;
+    height: calc(var(--SheetRadius) + var(--SheetRise));
     --SheetRadius: clamp(1.75rem, 0.9rem + 3.4vw, 3.75rem);
     --SheetRise: 2.5rem;
     isolation: isolate;

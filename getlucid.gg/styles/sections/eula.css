@@ -1,0 +1,60 @@
+.EulaLayout {
+    display: grid;
+    justify-items: center;
+    max-width: 48rem;
+}
+
+.EulaList {
+    display: grid;
+    gap: var(--SpaceSmall);
+    width: 100%;
+    padding: var(--CardPadding);
+    border: 1px solid var(--BorderDefault);
+    border-radius: var(--RadiusLarge);
+    list-style: none;
+    counter-reset: eula;
+    background: var(--SurfaceBase);
+}
+
+.EulaList li {
+    position: relative;
+    padding-left: 2.25rem;
+    font-size: var(--SizeBody);
+    line-height: 1.55;
+    color: var(--InkMuted);
+    counter-increment: eula;
+}
+
+.EulaList li::before {
+    content: counter(eula);
+    position: absolute;
+    top: 0.1em;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: var(--RadiusRound);
+    font-size: var(--SizeMicro);
+    font-weight: var(--WeightMedium);
+    color: var(--AccentBright);
+    background: var(--AccentSoft);
+}
+
+.EulaList strong {
+    font-weight: var(--WeightMedium);
+    color: var(--InkStrong);
+}
+
+.EulaClosing {
+    margin-top: var(--SpaceLarge);
+    text-align: center;
+    color: var(--InkStrong);
+}
+
+.EulaCopy {
+    margin-top: var(--SpaceTiny);
+    font-size: var(--SizeCaption);
+    text-align: center;
+    color: var(--InkSubtle);
+}

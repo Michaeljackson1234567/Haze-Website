@@ -14,7 +14,7 @@
 <link href="assets/images/brand/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="assets/fonts/aspekta-450.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="assets/fonts/aspekta-500.woff2" rel="preload" type="font/woff2"/>
-<link as="image" fetchpriority="high" href="assets/images/scenes/day-sky.webp" rel="preload"/>
+<link as="image" fetchpriority="high" href="assets/images/scenes/haze-hero.webp" rel="preload"/>
 <link href="styles/tokens.css" rel="stylesheet"/>
 <link href="styles/base.css" rel="stylesheet"/>
 <link href="styles/layout.css" rel="stylesheet"/>
@@ -34,6 +34,7 @@
 <link href="styles/sections/personalise.css" rel="stylesheet"/>
 <link href="styles/sections/pricing.css" rel="stylesheet"/>
 <link href="styles/sections/questions.css" rel="stylesheet"/>
+<link href="styles/sections/eula.css" rel="stylesheet"/>
 <link href="styles/sections/closing.css" rel="stylesheet"/>
 <script src="scripts/boot.js"></script>
 <script defer="" src="scripts/config.js"></script>
@@ -80,8 +81,7 @@
 <main id="Content">
 <section aria-labelledby="HeroTitle" class="Hero LightZone" data-hero="" id="Top">
 <div aria-hidden="true" class="HeroScene">
-<img alt="" class="SceneSky" data-parallax="far" fetchpriority="high" height="992" src="assets/images/scenes/day-sky.webp" width="1586"/>
-<img alt="" class="SceneCorners" data-parallax="far" height="992" src="assets/images/scenes/day-corners.webp" width="1586"/>
+<img alt="" class="SceneSky" data-parallax="far" fetchpriority="high" height="992" src="assets/images/scenes/haze-hero.webp" width="1586"/>
 <svg class="SceneLines" data-parallax="middle">
 <g>
 <path d="M0-190A450 450 0 0 1 0 710" pathlength="1"></path>
@@ -94,7 +94,6 @@
 <path d="M544 0V1200" pathlength="1"></path>
 </g>
 </svg>
-<img alt="" class="SceneKnight" data-parallax="near" height="1289" src="assets/images/pieces/knight.webp" width="720"/>
 </div>
 <header class="HeroContent">
 <h1 id="HeroTitle">
@@ -152,27 +151,7 @@
 <p class="Statement" data-reveal=""><strong>Haze brings it all into one Windows workspace.</strong> A complete, optimized script environment, an editor with useful diagnostics, and a home for every game, script and client. Built to work together from the start.</p>
 </div>
 </section>
-<section aria-labelledby="CommunityTitle" class="Community Section" id="Community">
-<div class="Container">
-<header class="SectionHeader">
-<h2 class="SectionTitle" data-reveal="soft" id="CommunityTitle">Built by the community’s <strong>top developers</strong>.</h2>
-</header>
-<dl class="CommunityStats" data-reveal-group="">
-<div class="CommunityStat" data-reveal="">
-<dt>Downloads across previous products</dt>
-<dd data-count="" data-count-duration="1400">2M+</dd>
-</div>
-<div class="CommunityStat" data-reveal="">
-<dt>Hours of playtime</dt>
-<dd data-count="" data-count-delay="120" data-count-duration="1800">23M+</dd>
-</div>
-<div class="CommunityStat" data-reveal="">
-<dt>Building for the community</dt>
-<dd data-count="" data-count-delay="240" data-count-duration="1600">8 years+</dd>
-</div>
-</dl>
-</div>
-</section>
+<div aria-hidden="true" class="Community"></div>
 <section aria-labelledby="CapabilityTitle" class="Capability Section" id="Capability">
 <div class="Container">
 <header class="SectionHeader">
@@ -197,7 +176,6 @@
 <li class="BoardSquare"><img alt="Natural Disaster Survival" class="BoardTile" height="256" loading="lazy" src="assets/images/games/natural-disaster.webp" width="256"/></li>
 <li class="BoardSquare"><img alt="Tower of Hell" class="BoardTile" height="256" loading="lazy" src="assets/images/games/tower-of-hell.webp" width="256"/></li>
 </ul>
-<img alt="" class="BoardKnight" height="1289" loading="lazy" src="assets/images/pieces/knight.webp" width="720"/>
 </figure>
 <p class="SectionLead CapabilityLead" data-reveal="soft">Haze’s environment combines optimized execution, complete libraries and precise error reporting. Scripts load quickly, their libraries behave as expected, and errors point to the script that failed.</p>
 </div>
@@ -539,9 +517,28 @@
 </ul>
 </div>
 </section>
+<section aria-labelledby="EulaTitle" class="Eula Section" id="EULA">
+<div class="Container EulaLayout">
+<header class="SectionHeader">
+<h2 class="SectionTitle" data-reveal="soft" id="EulaTitle">Haze Executor EULA.</h2>
+<p class="SectionLead" data-reveal="soft">By using Haze Executor, you agree to the following terms:</p>
+</header>
+<ol class="EulaList" data-reveal="fade">
+<li><strong>Acceptance:</strong> By downloading or using Haze Executor, you agree to this EULA.</li>
+<li><strong>Personal Use:</strong> Do not redistribute, resell, or claim Haze Executor as your own.</li>
+<li><strong>No Modifications:</strong> Do not modify or reupload the software without permission.</li>
+<li><strong>No Warranty:</strong> Haze Executor is provided &ldquo;as is&rdquo; without guarantees of uninterrupted service.</li>
+<li><strong>User Responsibility:</strong> You are responsible for how you use the software.</li>
+<li><strong>Updates:</strong> Features and terms may change at any time.</li>
+<li><strong>Termination:</strong> Access may be restricted if these terms are violated.</li>
+</ol>
+<p class="EulaClosing" data-reveal="fade"><strong>By using Haze Executor, you acknowledge and agree to these terms.</strong></p>
+<p class="EulaCopy" data-reveal="fade">&copy; Haze Executor. All rights reserved.</p>
+</div>
+</section>
 <section aria-labelledby="ClosingTitle" class="Closing Section" id="Download">
 <div class="Container ClosingFrame" data-reveal="scale">
-<img alt="" class="ClosingSky" decoding="async" height="992" loading="lazy" src="assets/images/scenes/night-sky.webp" width="1586"/>
+<img alt="" class="ClosingSky" decoding="async" height="992" loading="lazy" src="assets/images/scenes/haze-closing.webp" width="1586"/>
 <div class="ClosingContent" data-reveal-group="">
 <h2 class="ClosingTitle" data-reveal="soft" id="ClosingTitle">Ready when you are.</h2>
 <p class="ClosingCopy" data-reveal="soft">Download Haze for Windows and get scripting.</p>
@@ -565,11 +562,12 @@
 <li><a class="FooterLink" href="#Performance">Performance</a></li>
 <li><a class="FooterLink" href="#Downloads">Download</a></li>
 <li><a class="FooterLink" href="#Questions">FAQ</a></li>
+<li><a class="FooterLink" href="#EULA">EULA</a></li>
 <li><button aria-describedby="DocsStatus" class="FooterLink" data-coming-soon="" type="button">Docs</button></li>
 <li><a class="FooterLink" href="https://discord.gg/ewNegkuf5X" rel="noopener noreferrer" target="_blank">Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a></li>
 </ul>
 </nav>
-<p class="FooterNote">© 2026 Haze</p>
+<p class="FooterNote">© 2026 Haze Executor</p>
 </div>
 </footer>
 <div class="Tooltip" hidden="" id="DocsStatus" role="tooltip">Coming soon</div>

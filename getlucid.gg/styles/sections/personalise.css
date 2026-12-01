@@ -122,7 +122,6 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: url("../../assets/images/pieces/knight.webp") right -3rem top 0.75rem / auto 125% no-repeat;
     opacity: 0.1;
     filter: var(--CardArt);
     transition: filter var(--DurationSlow) var(--ThemeEase) var(--ThemeDelay);

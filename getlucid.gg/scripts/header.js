@@ -21,7 +21,8 @@
         Performance: 'Introduction',
         Personalise: 'Introduction',
         Downloads: 'Downloads',
-        Questions: 'Questions'
+        Questions: 'Questions',
+        EULA: 'Questions'
     };
 
     let menuOpen = false;

@@ -7,10 +7,10 @@
     --CardHeight: calc(var(--CardWidth) * 0.5862);
     --SceneHeight: clamp(32rem, 100svh - 2 * var(--FrameInset), 90rem);
     --SceneFocus: 50% 45%;
-    --SkyTop: #1479e6;
-    --SkyBottom: #e9f4fc;
-    --IceBlue: #c4e4fc;
-    --GuideInk: #d1edff;
+    --SkyTop: #3b2570;
+    --SkyBottom: #ece6f8;
+    --IceBlue: #e2d6ff;
+    --GuideInk: #e6dcff;
     --HeroPlay: paused;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -44,21 +44,14 @@
     background: linear-gradient(rgb(255 255 255 / 0), rgb(255 255 255 / 0.06) 18%, rgb(255 255 255 / 0.28) 42%, rgb(255 255 255 / 0.68) 68%, rgb(255 255 255 / 0.94) 88%, var(--LightSurface));
 }
 
-.SceneSky,
-.SceneCorners {
+.SceneSky {
     grid-area: 1 / 1;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: var(--SceneFocus);
+    filter: brightness(0.68) saturate(1.1);
     will-change: transform;
-}
-
-.SceneCorners {
-    mask-image: url("../../assets/images/scenes/corner-mask.svg");
-    mask-size: cover;
-    mask-position: var(--SceneFocus);
-    mask-repeat: no-repeat;
 }
 
 .SceneLines {
@@ -80,16 +73,6 @@
 .SceneLines path {
     stroke-dasharray: 1;
     vector-effect: non-scaling-stroke;
-}
-
-.SceneKnight {
-    grid-area: 1 / 1;
-    justify-self: end;
-    align-self: start;
-    width: clamp(13rem, 21vw, 25rem);
-    margin: clamp(4.5rem, 2rem + 7svh, 8rem) clamp(1rem, 5vw, 6rem) 0 0;
-    opacity: 0.47;
-    mask-image: linear-gradient(#000 44%, rgb(0 0 0 / 0.7) 62%, rgb(0 0 0 / 0.27) 77%, transparent 93%);
 }
 
 .HeroContent {
@@ -159,13 +142,6 @@
     }
 }
 
-@keyframes KnightDrift {
-    from {
-        opacity: 0;
-        translate: 0.75rem 0.5rem;
-    }
-}
-
 @keyframes DrawLine {
     from {
         stroke-dashoffset: 1;
@@ -192,14 +168,8 @@
     animation-play-state: var(--HeroPlay);
 }
 
-.MotionReady .SceneSky,
-.MotionReady .SceneCorners {
+.MotionReady .SceneSky {
     animation: SceneSettle 1.6s var(--EaseOut) backwards;
-    animation-play-state: var(--HeroPlay);
-}
-
-.MotionReady .SceneKnight {
-    animation: KnightDrift 1.2s var(--EaseOut) 0.15s backwards;
     animation-play-state: var(--HeroPlay);
 }
 
@@ -257,10 +227,6 @@
         --CardWidth: min(76vw, max(26rem, var(--FitWidth)));
     }
 
-    .SceneKnight {
-        width: 12rem;
-        margin-right: 1rem;
-    }
 }
 
 @media (width < 48rem) {
@@ -272,16 +238,10 @@
         transform: translateX(50%) scale(0.62);
     }
 
-    .SceneKnight {
-        width: 9.5rem;
-        margin-right: -1.5rem;
-        opacity: 0.3;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .MotionReady .HeroScene,
-    .MotionReady .SceneKnight,
     .MotionReady .HeroWordmark,
     .MotionReady .HeroTagline,
     .MotionReady .HeroSummary,
@@ -292,7 +252,6 @@
     }
 
     .MotionReady .SceneSky,
-    .MotionReady .SceneCorners,
     .MotionReady .SceneLines path {
         animation: none;
     }
