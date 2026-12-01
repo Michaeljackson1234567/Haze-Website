@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'self'" http-equiv="Content-Security-Policy"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="Lucid is a scripting utility for Windows: an editor, script hub, clients and accounts in one workspace." name="description"/>
+<title>Lucid</title>
+<link href="index.html" rel="canonical"/>
+<link href="assets/images/brand/favicon.png" rel="icon" type="image/png"/>
+<link as="font" crossorigin="" href="assets/fonts/aspekta-450.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="assets/fonts/aspekta-500.woff2" rel="preload" type="font/woff2"/>
+<link as="image" fetchpriority="high" href="assets/images/scenes/day-sky.webp" rel="preload"/>
+<link href="styles/tokens.css" rel="stylesheet"/>
+<link href="styles/base.css" rel="stylesheet"/>
+<link href="styles/layout.css" rel="stylesheet"/>
+<link href="styles/motion.css" rel="stylesheet"/>
+<link href="styles/components/buttons.css" rel="stylesheet"/>
+<link href="styles/components/card.css" rel="stylesheet"/>
+<link href="styles/components/header.css" rel="stylesheet"/>
+<link href="styles/components/tooltip.css" rel="stylesheet"/>
+<link href="styles/components/dialog.css" rel="stylesheet"/>
+<link href="styles/components/footer.css" rel="stylesheet"/>
+<link href="styles/sections/hero.css" rel="stylesheet"/>
+<link href="styles/sections/gallery.css" rel="stylesheet"/>
+<link href="styles/sections/introduction.css" rel="stylesheet"/>
+<link href="styles/sections/community.css" rel="stylesheet"/>
+<link href="styles/sections/capability.css" rel="stylesheet"/>
+<link href="styles/sections/features.css" rel="stylesheet"/>
+<link href="styles/sections/performance.css" rel="stylesheet"/>
+<link href="styles/sections/personalise.css" rel="stylesheet"/>
+<link href="styles/sections/pricing.css" rel="stylesheet"/>
+<link href="styles/sections/questions.css" rel="stylesheet"/>
+<link href="styles/sections/closing.css" rel="stylesheet"/>
+<script src="scripts/boot.js"></script>
+<script defer="" src="scripts/config.js"></script>
+<script defer="" src="scripts/core.js"></script>
+<script defer="" src="scripts/header.js"></script>
+<script defer="" src="scripts/tooltip.js"></script>
+<script defer="" src="scripts/hero.js"></script>
+<script defer="" src="scripts/gallery.js"></script>
+<script defer="" src="scripts/introduction.js"></script>
+<script defer="" src="scripts/capability.js"></script>
+<script defer="" src="scripts/performance.js"></script>
+<script defer="" src="scripts/personalise.js"></script>
+<script defer="" src="scripts/pricing.js"></script>
+<script defer="" src="scripts/questions.js"></script>
+<script src="scripts/licence.js" type="module"></script>
+</head>
+<body>
+<a class="SkipLink" href="#Content">Skip to content</a>
+<header class="SiteHeader" data-state="top">
+<nav aria-label="Main" class="HeaderBar">
+<a aria-label="Lucid, back to top" class="HeaderBrand" href="#Top">
+<img alt="" height="469" src="assets/images/brand/wordmark.webp" width="1200"/>
+</a>
+<ul class="HeaderLinks" id="HeaderMenu">
+<li><a class="HeaderLink" href="#Introduction">About</a></li>
+<li><a class="HeaderLink" href="#Pricing">Pricing</a></li>
+<li><a class="HeaderLink" href="#Questions">FAQ</a></li>
+<li><button aria-describedby="DocsStatus" aria-disabled="true" class="HeaderLink" data-coming-soon="" type="button">Docs</button></li>
+<li>
+<a class="HeaderLink" href="discord.html" rel="noopener noreferrer" target="_blank">
+                            Discord
+                            <span class="VisuallyHidden">(opens in a new tab)</span>
+</a>
+</li>
+</ul>
+<a class="Button PrimaryButton SmallButton HeaderAction" data-open-download="" href="#Download">Get Lucid</a>
+<button aria-controls="HeaderMenu" aria-expanded="false" aria-label="Open menu" class="MenuToggle" type="button">
+<svg aria-hidden="true" viewbox="0 0 16 16">
+<path d="M2.5 5.5h11"></path>
+<path d="M2.5 10.5h11"></path>
+</svg>
+</button>
+</nav>
+</header>
+<main id="Content">
+<section aria-labelledby="HeroTitle" class="Hero LightZone" data-hero="" id="Top">
+<div aria-hidden="true" class="HeroScene">
+<img alt="" class="SceneSky" data-parallax="far" fetchpriority="high" height="992" src="assets/images/scenes/day-sky.webp" width="1586"/>
+<img alt="" class="SceneCorners" data-parallax="far" height="992" src="assets/images/scenes/day-corners.webp" width="1586"/>
+<svg class="SceneLines" data-parallax="middle">
+<g>
+<path d="M0-190A450 450 0 0 1 0 710" pathlength="1"></path>
+<path d="M0-190A450 450 0 0 0 0 710" pathlength="1"></path>
+<path d="M0-55A315 315 0 0 1 0 575" pathlength="1"></path>
+<path d="M0-55A315 315 0 0 0 0 575" pathlength="1"></path>
+<path d="M0 112H1800" pathlength="1"></path>
+<path d="M0 112H-1800" pathlength="1"></path>
+<path d="M-544 0V1200" pathlength="1"></path>
+<path d="M544 0V1200" pathlength="1"></path>
+</g>
+</svg>
+<img alt="" class="SceneKnight" data-parallax="near" height="1289" src="assets/images/pieces/knight.webp" width="720"/>
+</div>
+<header class="HeroContent">
+<h1 id="HeroTitle">
+<img alt="Lucid" class="HeroWordmark" height="469" src="assets/images/brand/wordmark.webp" width="1200"/>
+</h1>
+<p class="HeroTagline">A scripting utility for Windows.</p>
+<p class="HeroSummary">Editor, script hub, clients and accounts.</p>
+<div class="HeroActions">
+<a class="Button PrimaryButton LargeButton" data-open-download="" href="#Download">Get Lucid</a>
+<a class="Button GlassButton LargeButton" href="#Pricing">See pricing</a>
+</div>
+</header>
+<section aria-label="Lucid, screen by screen" aria-roledescription="carousel" class="Gallery" data-gallery="" data-playing="false">
+<div aria-live="off" class="GalleryStage" data-gallery-stage="">
+<figure aria-labelledby="ScreenExecution" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryExecution" role="tabpanel" tabindex="0">
+<img alt="Execution: editor, console and selected clients" draggable="false" height="680" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/execution.webp" srcset="assets/images/product/screens/execution.webp 1160w, assets/images/product/screens/execution@2x.webp 2320w" width="1160"/>
+</figure>
+<figure aria-hidden="true" aria-labelledby="ScreenHome" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryHome" role="tabpanel">
+<img alt="Home: recently played games, activity and saved scripts" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/home.webp" srcset="assets/images/product/screens/home.webp 1160w, assets/images/product/screens/home@2x.webp 2320w" width="1160"/>
+</figure>
+<figure aria-hidden="true" aria-labelledby="ScreenScripts" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryScripts" role="tabpanel">
+<img alt="Scripts: games and a filtered script hub" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/scripts.webp" srcset="assets/images/product/screens/scripts.webp 1160w, assets/images/product/screens/scripts@2x.webp 2320w" width="1160"/>
+</figure>
+<figure aria-hidden="true" aria-labelledby="ScreenAccounts" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryAccounts" role="tabpanel">
+<img alt="Accounts: account manager and joining a game together" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/accounts.webp" srcset="assets/images/product/screens/accounts.webp 1160w, assets/images/product/screens/accounts@2x.webp 2320w" width="1160"/>
+</figure>
+<figure aria-hidden="true" aria-labelledby="ScreenSettings" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GallerySettings" role="tabpanel">
+<img alt="Settings: appearance settings and twelve themes" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/settings.webp" srcset="assets/images/product/screens/settings.webp 1160w, assets/images/product/screens/settings@2x.webp 2320w" width="1160"/>
+</figure>
+</div>
+<div aria-label="Screen controls" class="GalleryControls" role="group">
+<button aria-label="Previous screen" class="GalleryButton" data-gallery-previous="" type="button">
+<svg aria-hidden="true" class="GalleryIcon" fill="none" height="8" viewbox="0 0 5 8" width="5"><path clip-rule="evenodd" d="M4.14701 0.164505C4.25234 0.269974 4.31151 0.412942 4.31151 0.562005C4.31151 0.711068 4.25234 0.854036 4.14701 0.959505L1.35701 3.74951L4.14701 6.53951C4.20227 6.591 4.2466 6.6531 4.27734 6.7221C4.30808 6.7911 4.32462 6.86559 4.32595 6.94111C4.32728 7.01664 4.31339 7.09166 4.2851 7.1617C4.25681 7.23174 4.2147 7.29537 4.16128 7.34878C4.10787 7.4022 4.04424 7.44431 3.9742 7.4726C3.90416 7.50089 3.82914 7.51478 3.75361 7.51345C3.67809 7.51212 3.6036 7.49558 3.5346 7.46484C3.4656 7.4341 3.4035 7.38977 3.35201 7.33451L0.164505 4.14701C0.059167 4.04154 0 3.89857 0 3.74951C0 3.60044 0.059167 3.45747 0.164505 3.35201L3.35201 0.164505C3.45747 0.059167 3.60044 0 3.74951 0C3.89857 0 4.04154 0.059167 4.14701 0.164505Z" fill="currentColor" fill-opacity="0.6" fill-rule="evenodd"></path></svg>
+</button>
+<div aria-label="Lucid screens" class="GalleryTabs" role="tablist">
+<button aria-controls="GalleryExecution" aria-label="Execution" aria-selected="true" class="GalleryTab" id="ScreenExecution" role="tab" type="button"></button>
+<button aria-controls="GalleryHome" aria-label="Home" aria-selected="false" class="GalleryTab" id="ScreenHome" role="tab" tabindex="-1" type="button"></button>
+<button aria-controls="GalleryScripts" aria-label="Scripts" aria-selected="false" class="GalleryTab" id="ScreenScripts" role="tab" tabindex="-1" type="button"></button>
+<button aria-controls="GalleryAccounts" aria-label="Accounts" aria-selected="false" class="GalleryTab" id="ScreenAccounts" role="tab" tabindex="-1" type="button"></button>
+<button aria-controls="GallerySettings" aria-label="Settings" aria-selected="false" class="GalleryTab" id="ScreenSettings" role="tab" tabindex="-1" type="button"></button>
+</div>
+<button aria-label="Next screen" class="GalleryButton" data-gallery-next="" type="button">
+<svg aria-hidden="true" class="GalleryIcon" fill="none" height="8" viewbox="0 0 5 8" width="5"><path clip-rule="evenodd" d="M0.164505 0.164505C0.269974 0.059167 0.412942 0 0.562005 0C0.711068 0 0.854036 0.059167 0.959505 0.164505L4.14701 3.35201C4.25234 3.45747 4.31151 3.60044 4.31151 3.74951C4.31151 3.89857 4.25234 4.04154 4.14701 4.14701L0.959505 7.33451C0.852874 7.43387 0.711839 7.48796 0.566113 7.48539C0.420388 7.48282 0.281349 7.42378 0.178289 7.32072C0.0752292 7.21766 0.0161946 7.07862 0.0136235 6.9329C0.0110523 6.78717 0.0651452 6.64614 0.164505 6.53951L2.9545 3.74951L0.164505 0.959505C0.0591674 0.854036 0 0.711068 0 0.562005C0 0.412942 0.0591674 0.269974 0.164505 0.164505Z" fill="currentColor" fill-opacity="0.6" fill-rule="evenodd"></path></svg>
+</button>
+</div>
+</section>
+</section>
+<section aria-labelledby="IntroductionTitle" class="Introduction LightZone Section" data-statement="" id="Introduction">
+<div class="Container IntroductionLayout">
+<h2 class="Eyebrow" data-reveal="soft" id="IntroductionTitle">Introducing Lucid</h2>
+<p class="Statement" data-reveal=""><strong>Running a script should be the easy part.</strong> You shouldn’t have to trade performance for compatibility, lose your setup when you change games, or guess what went wrong.</p>
+<p class="Statement" data-reveal=""><strong>Lucid brings it all into one Windows workspace.</strong> A complete, optimized script environment, an editor with useful diagnostics, and a home for every game, script and client. Built to work together from the start.</p>
+</div>
+</section>
+<section aria-labelledby="CommunityTitle" class="Community Section" id="Community">
+<div class="Container">
+<header class="SectionHeader">
+<h2 class="SectionTitle" data-reveal="soft" id="CommunityTitle">Built by the community’s <strong>top developers</strong>.</h2>
+</header>
+<dl class="CommunityStats" data-reveal-group="">
+<div class="CommunityStat" data-reveal="">
+<dt>Downloads across previous products</dt>
+<dd data-count="" data-count-duration="1400">2M+</dd>
+</div>
+<div class="CommunityStat" data-reveal="">
+<dt>Hours of playtime</dt>
+<dd data-count="" data-count-delay="120" data-count-duration="1800">23M+</dd>
+</div>
+<div class="CommunityStat" data-reveal="">
+<dt>Building for the community</dt>
+<dd data-count="" data-count-delay="240" data-count-duration="1600">8 years+</dd>
+</div>
+</dl>
+</div>
+</section>
+<section aria-labelledby="CapabilityTitle" class="Capability Section" id="Capability">
+<div class="Container">
+<header class="SectionHeader">
+<h2 class="SectionTitle" data-reveal="soft" id="CapabilityTitle">Any script that exists,<br/> Lucid can run it for you, <strong>undetected</strong>.</h2>
+</header>
+<figure class="BoardScene" data-board="">
+<ul aria-label="Examples of games, scripts and libraries" class="Board">
+<li class="BoardSquare"><img alt="Redz Hub" class="BoardTile" height="256" loading="lazy" src="assets/images/scripts/redz.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Blox Fruits" class="BoardTile" height="256" loading="lazy" src="assets/images/games/blox-fruits.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Infinite Yield" class="BoardTile" height="256" loading="lazy" src="assets/images/scripts/infinite-yield.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="DOORS" class="BoardTile" height="256" loading="lazy" src="assets/images/games/doors.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Murder Mystery 2" class="BoardTile" height="256" loading="lazy" src="assets/images/games/murder-mystery-2.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Fisch" class="BoardTile" height="256" loading="lazy" src="assets/images/games/fisch.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Arsenal" class="BoardTile" height="256" loading="lazy" src="assets/images/games/arsenal.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Welcome to Bloxburg" class="BoardTile" height="256" loading="lazy" src="assets/images/games/bloxburg.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Brookhaven" class="BoardTile" height="256" loading="lazy" src="assets/images/games/brookhaven.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Dex Explorer" class="BoardTile" height="256" loading="lazy" src="assets/images/scripts/dex.svg" width="256"/></li>
+<li class="BoardSquare"><img alt="Adopt Me!" class="BoardTile" height="256" loading="lazy" src="assets/images/games/adopt-me.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Bee Swarm Simulator" class="BoardTile" height="256" loading="lazy" src="assets/images/games/bee-swarm.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Dead Rails" class="BoardTile" height="256" loading="lazy" src="assets/images/games/dead-rails.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="The Strongest Battlegrounds" class="BoardTile" height="256" loading="lazy" src="assets/images/games/strongest-battlegrounds.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Natural Disaster Survival" class="BoardTile" height="256" loading="lazy" src="assets/images/games/natural-disaster.webp" width="256"/></li>
+<li class="BoardSquare"><img alt="Tower of Hell" class="BoardTile" height="256" loading="lazy" src="assets/images/games/tower-of-hell.webp" width="256"/></li>
+</ul>
+<img alt="" class="BoardKnight" height="1289" loading="lazy" src="assets/images/pieces/knight.webp" width="720"/>
+</figure>
+<p class="SectionLead CapabilityLead" data-reveal="soft">Lucid’s environment combines optimized execution, complete libraries and precise error reporting. Scripts load quickly, their libraries behave as expected, and errors point to the script that failed.</p>
+</div>
+</section>
+<section aria-labelledby="FeaturesTitle" class="Features Section" id="Features">
+<div class="Container">
+<header class="SectionHeader">
+<h2 class="SectionTitle" data-reveal="soft" id="FeaturesTitle">Write, find and run scripts.</h2>
+</header>
+<div class="FeatureGrid" data-reveal-group="">
+<article class="FeatureCard WideFeature Card" data-reveal="">
+<figure class="FeatureShot">
+<img alt="Lucid Home showing recently played games, saved script counts and activity." decoding="async" height="1360" loading="lazy" sizes="(min-width: 64rem) 46rem, 36rem" src="assets/images/product/screens/home@2x.webp" srcset="assets/images/product/screens/home.webp 1160w, assets/images/product/screens/home@2x.webp 2320w" width="2320"/>
+<img alt="" class="LightShot" decoding="async" height="960" loading="lazy" src="assets/images/product/screens/home-light.webp" width="1638"/>
+</figure>
+<h3 class="FeatureTitle">Game history and saved scripts.</h3>
+<p class="FeatureText">Your game history, saved scripts and execution settings stay together, ready for your next session.</p>
+</article>
+<article class="FeatureCard Card" data-reveal="">
+<figure class="FeatureShot">
+<img alt="Lucid’s client picker with Slayers 2, Murder Mystery 2 and Adopt Me selected." decoding="async" height="750" loading="lazy" src="assets/images/product/features/clients.webp" width="936"/>
+<img alt="" class="LightShot" decoding="async" height="1122" loading="lazy" src="assets/images/product/features/clients-light.webp" width="1402"/>
+</figure>
+<h3 class="FeatureTitle">One script, every client.</h3>
+<p class="FeatureText">Tick the clients you want and Execute runs on all of them at once. Unticked ones are left alone.</p>
+</article>
+<article class="FeatureCard Card" data-reveal="">
+<figure class="FeatureShot">
+<img alt="Lucid’s script hub with verified and keyless filters and execution controls." decoding="async" height="716" loading="lazy" src="assets/images/product/features/scripts.webp" width="1116"/>
+<img alt="" class="LightShot" decoding="async" height="1005" loading="lazy" src="assets/images/product/features/scripts-light.webp" width="1566"/>
+</figure>
+<h3 class="FeatureTitle">Search the script hub.</h3>
+<p class="FeatureText">Search the hub by game, keep to verified and keyless, and run one in a click.</p>
+</article>
+<article class="FeatureCard WideFeature Card" data-reveal="">
+<figure class="FeatureShot">
+<img alt="Lucid Console with client output, warnings, errors and links to the relevant lines." decoding="async" height="532" loading="lazy" src="assets/images/product/features/console.webp" width="1682"/>
+<img alt="" class="LightShot" decoding="async" height="724" loading="lazy" src="assets/images/product/features/console-light.webp" width="2171"/>
+</figure>
+<h3 class="FeatureTitle">A console that flags trouble.</h3>
+<p class="FeatureText">Output from every client in one place. Errors and warnings point straight to the line they came from.</p>
+</article>
+<article class="FeatureCard LicenceCard Card" data-reveal="" id="Licence">
+<figure class="FeatureShot">
+<img alt="Manage licence showing days remaining, licence key, hardware ID resets and renewal controls." decoding="async" height="722" loading="lazy" src="assets/images/product/features/licence.webp" width="1076"/>
+<img alt="" class="LightShot" decoding="async" height="1027" loading="lazy" src="assets/images/product/features/licence-light.webp" width="1531"/>
+</figure>
+<h3 class="FeatureTitle">Your licence, in one place.</h3>
+<p class="FeatureText">See the days left, copy your key, reset your HWID or renew, without leaving the app.</p>
+</article>
+<article class="FeatureCard ToolkitCard Card" data-reveal="">
+<h3 class="FeatureTitle">Clients</h3>
+<ul class="ToolkitList" data-reveal-group="">
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><rect height="14" rx="3" width="14" x="5" y="5"></rect><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"></path></svg>
+<h4 class="ToolkitName">Attach</h4>
+<p class="ToolkitText">As soon as a game loads, or when you choose.</p>
+</li>
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><rect height="8" rx="1" width="8" x="3" y="3"></rect><rect height="8" rx="1" width="7" x="14" y="3"></rect><rect height="7" rx="1" width="8" x="3" y="14"></rect><rect height="7" rx="1" width="7" x="14" y="14"></rect></svg>
+<h4 class="ToolkitName">Multiple clients</h4>
+<p class="ToolkitText">Every open game window, side by side.</p>
+</li>
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+<h4 class="ToolkitName">Auto-execute</h4>
+<p class="ToolkitText">Scripts that start the moment you attach.</p>
+</li>
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="m7 9 3 3-3 3m6 0h4"></path></svg>
+<h4 class="ToolkitName">Console</h4>
+<p class="ToolkitText">Output, warnings and errors from every client.</p>
+</li>
+</ul>
+</article>
+<article class="FeatureCard ToolkitCard Card" data-reveal="">
+<h3 class="FeatureTitle">Scripts</h3>
+<ul class="ToolkitList" data-reveal-group="">
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><path d="m8 16-2 3-3 2 2-5m4-1 5-5m-6 6-4-4 3-5h4l3-3 7-1-1 7-3 3v4l-5 3Z"></path></svg>
+<h4 class="ToolkitName">Execute</h4>
+<p class="ToolkitText">Run Luau on any attached client.</p>
+</li>
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7Z"></path><path d="M14 2v6h5M8 13h8m-8 4h5"></path></svg>
+<h4 class="ToolkitName">Decompiler</h4>
+<p class="ToolkitText">Read the scripts a game is running.</p>
+</li>
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><path d="m14 5 5-3 3 3-10 10-4-4Z"></path><path d="M9 14c-5-1-1 7-7 7 8 2 10-2 9-5"></path></svg>
+<h4 class="ToolkitName">Drawing</h4>
+<p class="ToolkitText">A drawing library for on-screen overlays.</p>
+</li>
+<li class="ToolkitItem" data-reveal="">
+<svg aria-hidden="true" class="ToolkitIcon" viewbox="0 0 24 24"><path d="M3 7V4h6l3 3h9v13H3Z"></path><path d="M3 11h18"></path></svg>
+<h4 class="ToolkitName">File access</h4>
+<p class="ToolkitText">Scripts can read and save their own files.</p>
+</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="PerformanceTitle" class="Performance Section" id="Performance">
+<div class="Container">
+<header class="SectionHeader" data-reveal-group="">
+<h2 class="SectionTitle" data-reveal="soft" id="PerformanceTitle">Execution performance.</h2>
+<p class="SectionLead" data-reveal="soft">Compare frame rate and loading times for the same script.</p>
+</header>
+<div class="BenchmarkGrid" data-reveal-group="">
+<article aria-labelledby="FramesTitle" class="Benchmark Card" data-benchmark="frames" data-reveal="scale">
+<header class="BenchmarkHeader">
+<h3 class="BenchmarkTitle" id="FramesTitle">Frame rate under load</h3>
+<p class="BenchmarkTag">Higher is better</p>
+</header>
+<p class="BenchmarkFigure">
+<strong class="FigureValue" data-figure-value=""><span data-figure-low="">60</span>–<span data-figure-high="">70</span> FPS</strong>
+<span class="FigureSubject" data-figure-subject="">
+<span class="SubjectName" data-product="lucid">Lucid</span>
+</span>
+</p>
+<figure class="FrameChart" data-frame-chart="">
+<figcaption class="VisuallyHidden">
+<table>
+<caption>Frame rate while running the same script under load for 60 seconds</caption>
+<thead>
+<tr>
+<th scope="col">Executor</th>
+<th scope="col">Frames per second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Lucid</th>
+<td>60 to 70</td>
+</tr>
+<tr>
+<th scope="row">Volt</th>
+<td>2 to 10</td>
+</tr>
+<tr>
+<th scope="row">Synapse Z</th>
+<td>12 to 24</td>
+</tr>
+<tr>
+<th scope="row">Potassium</th>
+<td>16 to 28</td>
+</tr>
+</tbody>
+</table>
+</figcaption>
+</figure>
+<ul aria-label="Highlight an executor" class="ProductLegend" data-legend="">
+<li><button aria-pressed="true" class="LegendButton" data-product="lucid" type="button">Lucid</button></li>
+<li><button aria-pressed="false" class="LegendButton" data-product="volt" type="button">Volt</button></li>
+<li><button aria-pressed="false" class="LegendButton" data-product="synapse" type="button">Synapse Z</button></li>
+<li><button aria-pressed="false" class="LegendButton" data-product="potassium" type="button">Potassium</button></li>
+</ul>
+</article>
+<article aria-labelledby="LoadingTitle" class="Benchmark Card" data-benchmark="loading" data-reveal="scale">
+<header class="BenchmarkHeader">
+<h3 class="BenchmarkTitle" id="LoadingTitle">Time to load the same script</h3>
+<p class="BenchmarkTag">Lower is better</p>
+</header>
+<p class="LoadFigure" data-load-figure="">
+<span class="FigureLine">
+<strong class="FigureValue"><span data-figure-number="">6</span> seconds</strong>
+<span class="SubjectName" data-product="lucid">Lucid</span>
+</span>
+</p>
+<figure class="LoadChart">
+<ul aria-label="Seconds to load the same script" class="LoadList" data-load-list="">
+<li class="LoadRow" data-product="lucid" data-seconds="6">
+<span class="LoadName">Lucid</span>
+<span class="LoadTrack">
+<span class="LoadBar"></span>
+<span class="LoadValue">6s</span>
+</span>
+</li>
+<li class="LoadRow" data-product="volt" data-seconds="16" tabindex="0">
+<span class="LoadName">Volt</span>
+<span class="LoadTrack">
+<span class="LoadBar"></span>
+<span class="LoadValue">16s</span>
+</span>
+</li>
+<li class="LoadRow" data-product="synapse" data-seconds="20" tabindex="0">
+<span class="LoadName">Synapse Z</span>
+<span class="LoadTrack">
+<span class="LoadBar"></span>
+<span class="LoadValue">20s</span>
+</span>
+</li>
+<li class="LoadRow" data-product="potassium" data-seconds="24" tabindex="0">
+<span class="LoadName">Potassium</span>
+<span class="LoadTrack">
+<span class="LoadBar"></span>
+<span class="LoadValue">24s</span>
+</span>
+</li>
+</ul>
+<ol aria-hidden="true" class="LoadAxis">
+<li>0</li>
+<li>8</li>
+<li>16</li>
+<li>24</li>
+<li>32s</li>
+</ol>
+<p class="VisuallyHidden" data-load-status="" role="status"></p>
+</figure>
+<p class="ChartHint" data-load-hint="">Select a bar to compare it with Lucid</p>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="PersonaliseTitle" class="Personalise Section" id="Personalise">
+<div class="Container">
+<header class="SectionHeader">
+<h2 class="SectionTitle" data-reveal="soft" id="PersonaliseTitle">Make Lucid yours.</h2>
+</header>
+<div class="PersonaliseGrid" data-reveal-group="">
+<article class="FeatureCard Card" data-reveal="">
+<div aria-label="Twelve Lucid themes: Lucid, Midnight, Paper, Graphite, Ember, Arctic, Obsidian, Sakura, Fjord, Lucid Light, Moss and Rosewood." class="FeatureShot ThemeWall" data-theme-wall="" role="img"></div>
+<h3 class="FeatureTitle">Twelve themes, tuned to you.</h3>
+<p class="FeatureText">Pick a theme, tune the colours and the window glass. Light, dark, and everything in between.</p>
+</article>
+<article class="FeatureCard Card" data-reveal="">
+<figure class="FeatureShot AccountsShot">
+<img alt="The join-a-game panel with two accounts selected and the same-server setting enabled." decoding="async" height="734" loading="lazy" src="assets/images/product/features/accounts.webp" width="680"/>
+<img alt="" class="LightShot" decoding="async" height="1303" loading="lazy" src="assets/images/product/features/accounts-light.webp" width="1207"/>
+</figure>
+<h3 class="FeatureTitle">Every account, one click away.</h3>
+<p class="FeatureText">Paste a game ID, pick your accounts, and join the same server together.</p>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="PricingTitle" class="Pricing Section" id="Pricing">
+<div class="Container">
+<header class="SectionHeader">
+<h2 class="SectionTitle" data-reveal="soft" id="PricingTitle">Pick your plan.</h2>
+</header>
+<div class="PlanGrid">
+<article aria-labelledby="WeeklyPlan" class="PlanCard Card" data-plan="weekly">
+<header class="PlanHeader">
+<h3 class="PlanName" id="WeeklyPlan">Weekly</h3>
+<p class="PlanTag">7 days</p>
+</header>
+<img alt="" class="PlanPiece" decoding="async" height="1428" loading="lazy" src="assets/images/pieces/pawn.webp" width="720"/>
+<p class="PlanPrice">
+<span class="VisuallyHidden">$5.99 USD per 7 days</span>
+<span aria-hidden="true" class="PriceAmount" data-price="">$5.99</span>
+<span aria-hidden="true" class="PricePeriod">/ 7 days</span>
+</p>
+<p class="PlanRate">About $0.86 per day</p>
+<a aria-label="Choose Weekly, $5.99 USD for 7 days" class="Button SecondaryButton WideButton PlanAction" href="resellers_3bc33baf.html">Choose Weekly <span aria-hidden="true">↗</span></a>
+<p class="PlanNote">Full Lucid access for 7 days.</p>
+</article>
+<article aria-labelledby="QuarterlyPlan" class="PlanCard RecommendedPlan Card" data-plan="quarterly">
+<p class="PlanBadge">Best value, save 33%</p>
+<header class="PlanHeader">
+<h3 class="PlanName" id="QuarterlyPlan">Quarterly</h3>
+<p class="PlanTag">90 days</p>
+</header>
+<img alt="" class="PlanPiece" decoding="async" height="1289" loading="lazy" src="assets/images/pieces/knight.webp" width="720"/>
+<p class="PlanPrice">
+<span class="VisuallyHidden">$39.99 USD per 90 days</span>
+<span aria-hidden="true" class="PriceAmount" data-price="">$39.99</span>
+<span aria-hidden="true" class="PricePeriod">/ 90 days</span>
+</p>
+<p class="PlanRate">About $0.44 per day</p>
+<a aria-label="Choose Quarterly, $39.99 USD for 90 days" class="Button AccentButton WideButton PlanAction" href="resellers_d7030379.html">Choose Quarterly <span aria-hidden="true">↗</span></a>
+<p class="PlanNote">Save $19.98 vs. three Monthly plans.</p>
+</article>
+<article aria-labelledby="MonthlyPlan" class="PlanCard Card" data-plan="monthly">
+<header class="PlanHeader">
+<h3 class="PlanName" id="MonthlyPlan">Monthly</h3>
+<p class="PlanTag">30 days</p>
+</header>
+<img alt="" class="PlanPiece" decoding="async" height="1421" loading="lazy" src="assets/images/pieces/rook.webp" width="720"/>
+<p class="PlanPrice">
+<span class="VisuallyHidden">$19.99 USD per 30 days</span>
+<span aria-hidden="true" class="PriceAmount" data-price="">$19.99</span>
+<span aria-hidden="true" class="PricePeriod">/ 30 days</span>
+</p>
+<p class="PlanRate">About $0.67 per day</p>
+<a aria-label="Choose Monthly, $19.99 USD for 30 days" class="Button SecondaryButton WideButton PlanAction" href="resellers_a46b682e.html">Choose Monthly <span aria-hidden="true">↗</span></a>
+<p class="PlanNote">Full Lucid access for 30 days.</p>
+</article>
+</div>
+<footer class="PricingFooter" data-reveal="fade">
+<p class="PlanIncludes">Every plan includes <strong>the full client</strong>, <strong>2 HWID resets a week</strong> and <strong>every update</strong> while your key is active.</p>
+<p class="PricingNote">Prices in USD. Save 33% compares $39.99 for 90 days with three $19.99 Monthly plans.</p>
+</footer>
+</div>
+</section>
+<section aria-labelledby="QuestionsTitle" class="Questions Section" id="Questions">
+<div class="Container QuestionsLayout">
+<header class="SectionHeader AlignStart" data-reveal-group="">
+<h2 class="SectionTitle" data-reveal="soft" id="QuestionsTitle">Questions, answered.</h2>
+<aside aria-labelledby="HelpTitle" class="QuestionsHelp" data-reveal="">
+<h3 id="HelpTitle">Still stuck?</h3>
+<p>Ask in the Lucid Discord and someone from the team will help you out.</p>
+<a class="TextButton" href="discord.html" rel="noopener noreferrer" target="_blank">Ask in Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a>
+</aside>
+</header>
+<ul data-accordion="" data-reveal="fade">
+<li class="QuestionItem" data-state="open">
+<h3>
+<button aria-controls="Answer1" aria-expanded="true" class="QuestionButton" id="Question1" type="button">
+                                    What do I need to run Lucid?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question1" class="QuestionAnswer" id="Answer1" role="region">
+<p>A Windows PC. Open your game, open Lucid, and it attaches to the clients that are running.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer2" aria-expanded="false" class="QuestionButton" id="Question2" type="button">
+                                    How does my key get into Lucid?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question2" class="QuestionAnswer" id="Answer2" role="region">
+<p>Press Get Lucid, paste your key and download. The app asks for the same key the first time you sign in, then remembers it.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer3" aria-expanded="false" class="QuestionButton" id="Question3" type="button">
+                                    What is an HWID reset?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question3" class="QuestionAnswer" id="Answer3" role="region">
+<p>Your key is tied to one PC. If you move to a new one, reset it from Home, under Manage licence. You get two resets a week.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer4" aria-expanded="false" class="QuestionButton" id="Question4" type="button">
+                                    How do I renew my licence?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question4" class="QuestionAnswer" id="Answer4" role="region">
+<p>Open Manage licence, paste your new key into the renewal field and select Activate. You can check your remaining days in the same panel.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer5" aria-expanded="false" class="QuestionButton" id="Question5" type="button">
+                                    What happens when the game updates?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question5" class="QuestionAnswer" id="Answer5" role="region">
+<p>Lucid checks for updates when it launches, and Home shows whether it works with the build you have before you join a game.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer6" aria-expanded="false" class="QuestionButton" id="Question6" type="button">
+                                    Can one script run on several clients?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question6" class="QuestionAnswer" id="Answer6" role="region">
+<p>Yes. Tick the clients you want in the Clients list and Execute runs on every checked one. Unticked clients are left alone.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer7" aria-expanded="false" class="QuestionButton" id="Question7" type="button">
+                                    Where are my accounts kept?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question7" class="QuestionAnswer" id="Answer7" role="region">
+<p>Accounts are stored encrypted on your PC. Lucid never uploads your cookies.</p>
+</div>
+</li>
+<li class="QuestionItem" data-state="closed">
+<h3>
+<button aria-controls="Answer8" aria-expanded="false" class="QuestionButton" id="Question8" type="button">
+                                    Where can I buy a key?
+                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
+</button>
+</h3>
+<div aria-labelledby="Question8" class="QuestionAnswer" id="Answer8" role="region">
+<p>Pick a plan on this page, or buy from a verified reseller. Every key works the same way and activates in the app.</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="ClosingTitle" class="Closing Section" id="Download">
+<div class="Container ClosingFrame" data-reveal="scale">
+<img alt="" class="ClosingSky" decoding="async" height="992" loading="lazy" src="assets/images/scenes/night-sky.webp" width="1586"/>
+<div class="ClosingContent" data-reveal-group="">
+<h2 class="ClosingTitle" data-reveal="soft" id="ClosingTitle">Ready when you are.</h2>
+<p class="ClosingCopy" data-reveal="soft">Paste your key and download Lucid for Windows.</p>
+<div class="ClosingActions" data-reveal="">
+<a class="Button PrimaryButton LargeButton" data-open-download="" href="#Download">Get Lucid</a>
+<a class="Button GlassButton LargeButton" href="#Pricing">See pricing</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="SiteFooter">
+<div class="Container FooterInner" data-reveal="fade">
+<a aria-label="Lucid, back to top" class="FooterBrand" href="#Top">
+<img alt="" decoding="async" height="469" loading="lazy" src="assets/images/brand/wordmark.webp" width="1200"/>
+</a>
+<nav aria-label="Footer" class="FooterNav">
+<ul class="FooterLinks">
+<li><a class="FooterLink" href="#Features">Features</a></li>
+<li><a class="FooterLink" href="#Performance">Performance</a></li>
+<li><a class="FooterLink" href="#Pricing">Pricing</a></li>
+<li><a class="FooterLink" href="#Questions">FAQ</a></li>
+<li><button aria-describedby="DocsStatus" class="FooterLink" data-coming-soon="" type="button">Docs</button></li>
+<li><a class="FooterLink" href="discord.html" rel="noopener noreferrer" target="_blank">Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a></li>
+</ul>
+</nav>
+<p class="FooterNote">© 2026 Lucid</p>
+</div>
+</footer>
+<dialog aria-labelledby="LicenceTitle" class="LicenceDialog" data-licence-dialog="" id="LicenceDialog">
+<button aria-label="Close" class="DialogClose" data-licence-close="" type="button">
+<svg aria-hidden="true" height="7" viewbox="0 0 8 7" width="8"><path d="M0.909096 0.140904C0.809573 0.0481681 0.677941 -0.00231796 0.54193 8.17931e-05C0.405919 0.00248154 0.276149 0.0575798 0.17996 0.153769C0.0837712 0.249958 0.028673 0.379728 0.0262732 0.515738C0.0238735 0.651749 0.0743595 0.783382 0.167096 0.882904L2.7711 3.4869L0.167096 6.0909C0.115515 6.13897 0.0741433 6.19693 0.0454489 6.26133C0.0167545 6.32573 0.00132545 6.39525 8.17057e-05 6.46574C-0.00116204 6.53623 0.011805 6.60625 0.0382097 6.67162C0.0646145 6.73699 0.103916 6.79638 0.153769 6.84623C0.203622 6.89608 0.263006 6.93539 0.328377 6.96179C0.393749 6.98819 0.463769 7.00116 0.534262 6.99992C0.604753 6.99867 0.674273 6.98325 0.738672 6.95455C0.803072 6.92586 0.861032 6.88448 0.909096 6.8329L3.5131 4.2289L6.1171 6.8329C6.16516 6.88448 6.22312 6.92586 6.28752 6.95455C6.35192 6.98325 6.42144 6.99867 6.49193 6.99992C6.56242 7.00116 6.63244 6.98819 6.69781 6.96179C6.76319 6.93539 6.82257 6.89608 6.87242 6.84623C6.92228 6.79638 6.96158 6.73699 6.98798 6.67162C7.01439 6.60625 7.02735 6.53623 7.02611 6.46574C7.02487 6.39525 7.00944 6.32573 6.98074 6.26133C6.95205 6.19693 6.91068 6.13897 6.8591 6.0909L4.2551 3.4869L6.8591 0.882904C6.95183 0.783382 7.00232 0.651749 6.99992 0.515738C6.99752 0.379728 6.94242 0.249958 6.84623 0.153769C6.75004 0.0575798 6.62027 0.00248154 6.48426 8.17931e-05C6.34825 -0.00231796 6.21662 0.0481681 6.1171 0.140904L3.5131 2.7449L0.909096 0.140904Z"></path></svg>
+</button>
+<section class="LicenceView" data-licence-view="form">
+<header class="LicenceHeader">
+<img alt="" class="LicenceMark" height="64" src="assets/images/brand/mark.webp" width="64"/>
+<h2 class="LicenceTitle" id="LicenceTitle" tabindex="-1">Verify your key <span class="TitleMuted">to download Lucid.</span></h2>
+</header>
+<form action="/api/site/download" class="LicenceForm" data-licence-form="" id="LicenceForm" method="post" novalidate="">
+<label class="FieldLabel" for="LicenceKey">Licence key</label>
+<span aria-hidden="true" class="KeyCount" data-licence-count="">0/15</span>
+<div class="KeyField" data-licence-field="">
+<svg aria-hidden="true" class="KeyIcon" viewbox="0 0 16 16"><circle cx="5" cy="8" r="2.75"></circle><path d="M7.75 8H14M11.5 8v2.25M13.75 8v1.5"></path></svg>
+<span aria-hidden="true" class="KeyGhost"><span class="GhostTyped" data-licence-typed=""></span><span data-licence-rest="">LUCID-XXXXX-XXXXX-XXXXX</span></span>
+<input aria-describedby="LicenceHint LicenceError" aria-invalid="false" autocapitalize="characters" autocomplete="off" autocorrect="off" class="KeyInput" data-licence-input="" enterkeyhint="go" id="LicenceKey" name="key" placeholder="LUCID-XXXXX-XXXXX-XXXXX" spellcheck="false" type="text"/>
+<button aria-label="Paste key" class="PasteButton" data-licence-paste="" type="button">Paste</button>
+</div>
+<p class="FieldHint" id="LicenceHint">Keys look like LUCID-XXXXX-XXXXX-XXXXX</p>
+<p class="FieldError" data-licence-error="" id="LicenceError" role="alert"></p>
+<div class="LicenceCheck" data-licence-check=""></div>
+</form>
+<div class="LicenceActions">
+<button class="Button SecondaryButton" data-licence-close="" type="button">Cancel</button>
+<button class="Button PrimaryButton SubmitButton" data-licence-submit="" disabled="" form="LicenceForm" type="submit">
+<span class="SubmitLabel">Download</span>
+<svg aria-hidden="true" class="ButtonSpinner" viewbox="0 0 16 16"><circle cx="8" cy="8" pathlength="1" r="6"></circle></svg>
+</button>
+</div>
+<footer class="LicenceFooter">Don’t have a key yet? <a class="TextButton" data-licence-pricing="" href="#Pricing">See pricing <span aria-hidden="true">›</span></a></footer>
+</section>
+<section class="LicenceView SuccessView" data-licence-view="success" hidden="">
+<header class="LicenceHeader">
+<svg aria-hidden="true" class="SuccessCheck" viewbox="0 0 64 64">
+<circle class="TickRing" cx="32" cy="32" pathlength="1" r="30"></circle>
+<path class="TickMark" d="m21 32.5 7.5 7.5L43 25.5" pathlength="1"></path>
+</svg>
+<h2 class="LicenceTitle" id="SuccessTitle" tabindex="-1">You’re all set.</h2>
+<p class="LicenceSummary" data-licence-message="" id="SuccessMessage">Your download is starting. Open Lucid.exe to continue.</p>
+</header>
+<div class="LicenceActions">
+<button class="Button SecondaryButton" data-licence-again="" hidden="" type="button">Download again</button>
+<a class="Button SecondaryButton" data-licence-pricing="" href="#Pricing">See pricing</a>
+<button class="Button PrimaryButton" data-licence-close="" type="button">Done</button>
+</div>
+</section>
+</dialog>
+<div class="Tooltip" hidden="" id="DocsStatus" role="tooltip">Coming soon</div>
+</body>
+</html>
