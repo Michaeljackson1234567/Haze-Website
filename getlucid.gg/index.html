@@ -6,10 +6,12 @@
 <meta content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'self'" http-equiv="Content-Security-Policy"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#ffffff" name="theme-color"/>
-<meta content="Lucid is a scripting utility for Windows: an editor, script hub, clients and accounts in one workspace." name="description"/>
-<title>Lucid</title>
+<meta content="Haze is a scripting utility for Windows: an editor, script hub, clients and accounts in one workspace." name="description"/>
+<title>Haze | A scripting utility for Windows</title>
 <link href="index.html" rel="canonical"/>
+<link href="favicon.ico" rel="icon" sizes="any"/>
 <link href="assets/images/brand/favicon.png" rel="icon" type="image/png"/>
+<link href="assets/images/brand/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="assets/fonts/aspekta-450.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="assets/fonts/aspekta-500.woff2" rel="preload" type="font/woff2"/>
 <link as="image" fetchpriority="high" href="assets/images/scenes/day-sky.webp" rel="preload"/>
@@ -21,7 +23,6 @@
 <link href="styles/components/card.css" rel="stylesheet"/>
 <link href="styles/components/header.css" rel="stylesheet"/>
 <link href="styles/components/tooltip.css" rel="stylesheet"/>
-<link href="styles/components/dialog.css" rel="stylesheet"/>
 <link href="styles/components/footer.css" rel="stylesheet"/>
 <link href="styles/sections/hero.css" rel="stylesheet"/>
 <link href="styles/sections/gallery.css" rel="stylesheet"/>
@@ -44,31 +45,30 @@
 <script defer="" src="scripts/introduction.js"></script>
 <script defer="" src="scripts/capability.js"></script>
 <script defer="" src="scripts/performance.js"></script>
-<script defer="" src="scripts/personalise.js"></script>
 <script defer="" src="scripts/pricing.js"></script>
 <script defer="" src="scripts/questions.js"></script>
-<script src="scripts/licence.js" type="module"></script>
 </head>
 <body>
 <a class="SkipLink" href="#Content">Skip to content</a>
 <header class="SiteHeader" data-state="top">
 <nav aria-label="Main" class="HeaderBar">
-<a aria-label="Lucid, back to top" class="HeaderBrand" href="#Top">
-<img alt="" height="469" src="assets/images/brand/wordmark.webp" width="1200"/>
+<a aria-label="Haze, back to top" class="HeaderBrand" href="#Top">
+<img alt="" class="BrandMark" height="256" src="assets/images/brand/mark.webp" width="256"/>
+<span class="BrandName">Haze</span>
 </a>
 <ul class="HeaderLinks" id="HeaderMenu">
 <li><a class="HeaderLink" href="#Introduction">About</a></li>
-<li><a class="HeaderLink" href="#Pricing">Pricing</a></li>
+<li><a class="HeaderLink" href="#Downloads">Download</a></li>
 <li><a class="HeaderLink" href="#Questions">FAQ</a></li>
 <li><button aria-describedby="DocsStatus" aria-disabled="true" class="HeaderLink" data-coming-soon="" type="button">Docs</button></li>
 <li>
-<a class="HeaderLink" href="discord.html" rel="noopener noreferrer" target="_blank">
+<a class="HeaderLink" href="https://discord.gg/ewNegkuf5X" rel="noopener noreferrer" target="_blank">
                             Discord
                             <span class="VisuallyHidden">(opens in a new tab)</span>
 </a>
 </li>
 </ul>
-<a class="Button PrimaryButton SmallButton HeaderAction" data-open-download="" href="#Download">Get Lucid</a>
+<a class="Button PrimaryButton SmallButton HeaderAction" href="#Downloads">Get Haze</a>
 <button aria-controls="HeaderMenu" aria-expanded="false" aria-label="Open menu" class="MenuToggle" type="button">
 <svg aria-hidden="true" viewbox="0 0 16 16">
 <path d="M2.5 5.5h11"></path>
@@ -98,43 +98,46 @@
 </div>
 <header class="HeroContent">
 <h1 id="HeroTitle">
-<img alt="Lucid" class="HeroWordmark" height="469" src="assets/images/brand/wordmark.webp" width="1200"/>
+<span class="HeroWordmark HeroLockup">
+<img alt="" class="HeroMark" height="256" src="assets/images/brand/mark.webp" width="256"/>
+<span class="HeroName">Haze</span>
+</span>
 </h1>
 <p class="HeroTagline">A scripting utility for Windows.</p>
 <p class="HeroSummary">Editor, script hub, clients and accounts.</p>
 <div class="HeroActions">
-<a class="Button PrimaryButton LargeButton" data-open-download="" href="#Download">Get Lucid</a>
-<a class="Button GlassButton LargeButton" href="#Pricing">See pricing</a>
+<a class="Button PrimaryButton LargeButton" href="#Downloads">Get Haze</a>
+<a class="Button GlassButton LargeButton" href="https://discord.gg/ewNegkuf5X" rel="noopener noreferrer" target="_blank">Join Discord</a>
 </div>
 </header>
-<section aria-label="Lucid, screen by screen" aria-roledescription="carousel" class="Gallery" data-gallery="" data-playing="false">
+<section aria-label="Haze, screen by screen" aria-roledescription="carousel" class="Gallery" data-gallery="" data-playing="false">
 <div aria-live="off" class="GalleryStage" data-gallery-stage="">
 <figure aria-labelledby="ScreenExecution" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryExecution" role="tabpanel" tabindex="0">
-<img alt="Execution: editor, console and selected clients" draggable="false" height="680" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/execution.webp" srcset="assets/images/product/screens/execution.webp 1160w, assets/images/product/screens/execution@2x.webp 2320w" width="1160"/>
+<img alt="Editor: file explorer, script tabs, toolbar and terminal" draggable="false" height="844" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/haze/editor-wide.webp" width="1440"/>
 </figure>
 <figure aria-hidden="true" aria-labelledby="ScreenHome" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryHome" role="tabpanel">
-<img alt="Home: recently played games, activity and saved scripts" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/home.webp" srcset="assets/images/product/screens/home.webp 1160w, assets/images/product/screens/home@2x.webp 2320w" width="1160"/>
+<img alt="Script hub: featured and new scripts with search and filters" draggable="false" height="844" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/haze/scripts-wide.webp" width="1440"/>
 </figure>
 <figure aria-hidden="true" aria-labelledby="ScreenScripts" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryScripts" role="tabpanel">
-<img alt="Scripts: games and a filtered script hub" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/scripts.webp" srcset="assets/images/product/screens/scripts.webp 1160w, assets/images/product/screens/scripts@2x.webp 2320w" width="1160"/>
+<img alt="Roblox: installed versions and launch controls" draggable="false" height="844" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/haze/roblox-wide.webp" width="1440"/>
 </figure>
 <figure aria-hidden="true" aria-labelledby="ScreenAccounts" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GalleryAccounts" role="tabpanel">
-<img alt="Accounts: account manager and joining a game together" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/accounts.webp" srcset="assets/images/product/screens/accounts.webp 1160w, assets/images/product/screens/accounts@2x.webp 2320w" width="1160"/>
+<img alt="Settings: client, injection and console options" draggable="false" height="844" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/haze/settings-wide.webp" width="1440"/>
 </figure>
 <figure aria-hidden="true" aria-labelledby="ScreenSettings" aria-roledescription="slide" class="GalleryCard" data-gallery-card="" id="GallerySettings" role="tabpanel">
-<img alt="Settings: appearance settings and twelve themes" draggable="false" height="680" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/product/screens/settings.webp" srcset="assets/images/product/screens/settings.webp 1160w, assets/images/product/screens/settings@2x.webp 2320w" width="1160"/>
+<img alt="Account: plan, cloud storage and Haze version" draggable="false" height="844" loading="lazy" sizes="(min-width: 1830px) 1024px, (min-width: 1024px) 56vw, 92vw" src="assets/images/haze/account-wide.webp" width="1440"/>
 </figure>
 </div>
 <div aria-label="Screen controls" class="GalleryControls" role="group">
 <button aria-label="Previous screen" class="GalleryButton" data-gallery-previous="" type="button">
 <svg aria-hidden="true" class="GalleryIcon" fill="none" height="8" viewbox="0 0 5 8" width="5"><path clip-rule="evenodd" d="M4.14701 0.164505C4.25234 0.269974 4.31151 0.412942 4.31151 0.562005C4.31151 0.711068 4.25234 0.854036 4.14701 0.959505L1.35701 3.74951L4.14701 6.53951C4.20227 6.591 4.2466 6.6531 4.27734 6.7221C4.30808 6.7911 4.32462 6.86559 4.32595 6.94111C4.32728 7.01664 4.31339 7.09166 4.2851 7.1617C4.25681 7.23174 4.2147 7.29537 4.16128 7.34878C4.10787 7.4022 4.04424 7.44431 3.9742 7.4726C3.90416 7.50089 3.82914 7.51478 3.75361 7.51345C3.67809 7.51212 3.6036 7.49558 3.5346 7.46484C3.4656 7.4341 3.4035 7.38977 3.35201 7.33451L0.164505 4.14701C0.059167 4.04154 0 3.89857 0 3.74951C0 3.60044 0.059167 3.45747 0.164505 3.35201L3.35201 0.164505C3.45747 0.059167 3.60044 0 3.74951 0C3.89857 0 4.04154 0.059167 4.14701 0.164505Z" fill="currentColor" fill-opacity="0.6" fill-rule="evenodd"></path></svg>
 </button>
-<div aria-label="Lucid screens" class="GalleryTabs" role="tablist">
-<button aria-controls="GalleryExecution" aria-label="Execution" aria-selected="true" class="GalleryTab" id="ScreenExecution" role="tab" type="button"></button>
-<button aria-controls="GalleryHome" aria-label="Home" aria-selected="false" class="GalleryTab" id="ScreenHome" role="tab" tabindex="-1" type="button"></button>
-<button aria-controls="GalleryScripts" aria-label="Scripts" aria-selected="false" class="GalleryTab" id="ScreenScripts" role="tab" tabindex="-1" type="button"></button>
-<button aria-controls="GalleryAccounts" aria-label="Accounts" aria-selected="false" class="GalleryTab" id="ScreenAccounts" role="tab" tabindex="-1" type="button"></button>
-<button aria-controls="GallerySettings" aria-label="Settings" aria-selected="false" class="GalleryTab" id="ScreenSettings" role="tab" tabindex="-1" type="button"></button>
+<div aria-label="Haze screens" class="GalleryTabs" role="tablist">
+<button aria-controls="GalleryExecution" aria-label="Editor" aria-selected="true" class="GalleryTab" id="ScreenExecution" role="tab" type="button"></button>
+<button aria-controls="GalleryHome" aria-label="Script hub" aria-selected="false" class="GalleryTab" id="ScreenHome" role="tab" tabindex="-1" type="button"></button>
+<button aria-controls="GalleryScripts" aria-label="Roblox" aria-selected="false" class="GalleryTab" id="ScreenScripts" role="tab" tabindex="-1" type="button"></button>
+<button aria-controls="GalleryAccounts" aria-label="Settings" aria-selected="false" class="GalleryTab" id="ScreenAccounts" role="tab" tabindex="-1" type="button"></button>
+<button aria-controls="GallerySettings" aria-label="Account" aria-selected="false" class="GalleryTab" id="ScreenSettings" role="tab" tabindex="-1" type="button"></button>
 </div>
 <button aria-label="Next screen" class="GalleryButton" data-gallery-next="" type="button">
 <svg aria-hidden="true" class="GalleryIcon" fill="none" height="8" viewbox="0 0 5 8" width="5"><path clip-rule="evenodd" d="M0.164505 0.164505C0.269974 0.059167 0.412942 0 0.562005 0C0.711068 0 0.854036 0.059167 0.959505 0.164505L4.14701 3.35201C4.25234 3.45747 4.31151 3.60044 4.31151 3.74951C4.31151 3.89857 4.25234 4.04154 4.14701 4.14701L0.959505 7.33451C0.852874 7.43387 0.711839 7.48796 0.566113 7.48539C0.420388 7.48282 0.281349 7.42378 0.178289 7.32072C0.0752292 7.21766 0.0161946 7.07862 0.0136235 6.9329C0.0110523 6.78717 0.0651452 6.64614 0.164505 6.53951L2.9545 3.74951L0.164505 0.959505C0.0591674 0.854036 0 0.711068 0 0.562005C0 0.412942 0.0591674 0.269974 0.164505 0.164505Z" fill="currentColor" fill-opacity="0.6" fill-rule="evenodd"></path></svg>
@@ -144,9 +147,9 @@
 </section>
 <section aria-labelledby="IntroductionTitle" class="Introduction LightZone Section" data-statement="" id="Introduction">
 <div class="Container IntroductionLayout">
-<h2 class="Eyebrow" data-reveal="soft" id="IntroductionTitle">Introducing Lucid</h2>
+<h2 class="Eyebrow" data-reveal="soft" id="IntroductionTitle">Introducing Haze</h2>
 <p class="Statement" data-reveal=""><strong>Running a script should be the easy part.</strong> You shouldn’t have to trade performance for compatibility, lose your setup when you change games, or guess what went wrong.</p>
-<p class="Statement" data-reveal=""><strong>Lucid brings it all into one Windows workspace.</strong> A complete, optimized script environment, an editor with useful diagnostics, and a home for every game, script and client. Built to work together from the start.</p>
+<p class="Statement" data-reveal=""><strong>Haze brings it all into one Windows workspace.</strong> A complete, optimized script environment, an editor with useful diagnostics, and a home for every game, script and client. Built to work together from the start.</p>
 </div>
 </section>
 <section aria-labelledby="CommunityTitle" class="Community Section" id="Community">
@@ -173,7 +176,7 @@
 <section aria-labelledby="CapabilityTitle" class="Capability Section" id="Capability">
 <div class="Container">
 <header class="SectionHeader">
-<h2 class="SectionTitle" data-reveal="soft" id="CapabilityTitle">Any script that exists,<br/> Lucid can run it for you, <strong>undetected</strong>.</h2>
+<h2 class="SectionTitle" data-reveal="soft" id="CapabilityTitle">Any script that exists,<br/> Haze can run it for you, <strong>undetected</strong>.</h2>
 </header>
 <figure class="BoardScene" data-board="">
 <ul aria-label="Examples of games, scripts and libraries" class="Board">
@@ -196,7 +199,7 @@
 </ul>
 <img alt="" class="BoardKnight" height="1289" loading="lazy" src="assets/images/pieces/knight.webp" width="720"/>
 </figure>
-<p class="SectionLead CapabilityLead" data-reveal="soft">Lucid’s environment combines optimized execution, complete libraries and precise error reporting. Scripts load quickly, their libraries behave as expected, and errors point to the script that failed.</p>
+<p class="SectionLead CapabilityLead" data-reveal="soft">Haze’s environment combines optimized execution, complete libraries and precise error reporting. Scripts load quickly, their libraries behave as expected, and errors point to the script that failed.</p>
 </div>
 </section>
 <section aria-labelledby="FeaturesTitle" class="Features Section" id="Features">
@@ -207,43 +210,38 @@
 <div class="FeatureGrid" data-reveal-group="">
 <article class="FeatureCard WideFeature Card" data-reveal="">
 <figure class="FeatureShot">
-<img alt="Lucid Home showing recently played games, saved script counts and activity." decoding="async" height="1360" loading="lazy" sizes="(min-width: 64rem) 46rem, 36rem" src="assets/images/product/screens/home@2x.webp" srcset="assets/images/product/screens/home.webp 1160w, assets/images/product/screens/home@2x.webp 2320w" width="2320"/>
-<img alt="" class="LightShot" decoding="async" height="960" loading="lazy" src="assets/images/product/screens/home-light.webp" width="1638"/>
+<img alt="Haze account page showing plan, cloud storage, linked devices and Haze version." decoding="async" height="900" loading="lazy" src="assets/images/haze/account.webp" width="1440"/>
 </figure>
-<h3 class="FeatureTitle">Game history and saved scripts.</h3>
-<p class="FeatureText">Your game history, saved scripts and execution settings stay together, ready for your next session.</p>
+<h3 class="FeatureTitle">Your account at a glance.</h3>
+<p class="FeatureText">Your plan, cloud storage, linked devices and Haze version, all in one place.</p>
 </article>
 <article class="FeatureCard Card" data-reveal="">
 <figure class="FeatureShot">
-<img alt="Lucid’s client picker with Slayers 2, Murder Mystery 2 and Adopt Me selected." decoding="async" height="750" loading="lazy" src="assets/images/product/features/clients.webp" width="936"/>
-<img alt="" class="LightShot" decoding="async" height="1122" loading="lazy" src="assets/images/product/features/clients-light.webp" width="1402"/>
+<img alt="Haze Roblox page with installed versions and launch buttons." decoding="async" height="900" loading="lazy" src="assets/images/haze/roblox.webp" width="1440"/>
 </figure>
-<h3 class="FeatureTitle">One script, every client.</h3>
-<p class="FeatureText">Tick the clients you want and Execute runs on all of them at once. Unticked ones are left alone.</p>
+<h3 class="FeatureTitle">Roblox, managed for you.</h3>
+<p class="FeatureText">Install, check and launch supported Roblox versions without leaving Haze.</p>
 </article>
 <article class="FeatureCard Card" data-reveal="">
 <figure class="FeatureShot">
-<img alt="Lucid’s script hub with verified and keyless filters and execution controls." decoding="async" height="716" loading="lazy" src="assets/images/product/features/scripts.webp" width="1116"/>
-<img alt="" class="LightShot" decoding="async" height="1005" loading="lazy" src="assets/images/product/features/scripts-light.webp" width="1566"/>
+<img alt="Haze script hub with featured and new scripts, search and filters." decoding="async" height="900" loading="lazy" src="assets/images/haze/scripts.webp" width="1440"/>
 </figure>
 <h3 class="FeatureTitle">Search the script hub.</h3>
-<p class="FeatureText">Search the hub by game, keep to verified and keyless, and run one in a click.</p>
+<p class="FeatureText">Browse featured and new scripts, filter by source and run one in a click.</p>
 </article>
 <article class="FeatureCard WideFeature Card" data-reveal="">
 <figure class="FeatureShot">
-<img alt="Lucid Console with client output, warnings, errors and links to the relevant lines." decoding="async" height="532" loading="lazy" src="assets/images/product/features/console.webp" width="1682"/>
-<img alt="" class="LightShot" decoding="async" height="724" loading="lazy" src="assets/images/product/features/console-light.webp" width="2171"/>
+<img alt="Haze editor with file explorer, script tabs and a terminal." decoding="async" height="900" loading="lazy" src="assets/images/haze/editor.webp" width="1440"/>
 </figure>
-<h3 class="FeatureTitle">A console that flags trouble.</h3>
-<p class="FeatureText">Output from every client in one place. Errors and warnings point straight to the line they came from.</p>
+<h3 class="FeatureTitle">An editor with a terminal.</h3>
+<p class="FeatureText">Write, open and save scripts in tabs, with an explorer and terminal always in reach.</p>
 </article>
-<article class="FeatureCard LicenceCard Card" data-reveal="" id="Licence">
+<article class="FeatureCard SettingsCard Card" data-reveal="" id="Settings">
 <figure class="FeatureShot">
-<img alt="Manage licence showing days remaining, licence key, hardware ID resets and renewal controls." decoding="async" height="722" loading="lazy" src="assets/images/product/features/licence.webp" width="1076"/>
-<img alt="" class="LightShot" decoding="async" height="1027" loading="lazy" src="assets/images/product/features/licence-light.webp" width="1531"/>
+<img alt="Haze client settings with injection, clients and console options." decoding="async" height="900" loading="lazy" src="assets/images/haze/settings.webp" width="1440"/>
 </figure>
-<h3 class="FeatureTitle">Your licence, in one place.</h3>
-<p class="FeatureText">See the days left, copy your key, reset your HWID or renew, without leaving the app.</p>
+<h3 class="FeatureTitle">Every client, set up once.</h3>
+<p class="FeatureText">Auto inject, auto execute, multi instance and console redirection are each a toggle away.</p>
 </article>
 <article class="FeatureCard ToolkitCard Card" data-reveal="">
 <h3 class="FeatureTitle">Clients</h3>
@@ -313,7 +311,7 @@
 <p class="BenchmarkFigure">
 <strong class="FigureValue" data-figure-value=""><span data-figure-low="">60</span>–<span data-figure-high="">70</span> FPS</strong>
 <span class="FigureSubject" data-figure-subject="">
-<span class="SubjectName" data-product="lucid">Lucid</span>
+<span class="SubjectName" data-product="haze">Haze</span>
 </span>
 </p>
 <figure class="FrameChart" data-frame-chart="">
@@ -328,7 +326,7 @@
 </thead>
 <tbody>
 <tr>
-<th scope="row">Lucid</th>
+<th scope="row">Haze</th>
 <td>60 to 70</td>
 </tr>
 <tr>
@@ -348,7 +346,7 @@
 </figcaption>
 </figure>
 <ul aria-label="Highlight an executor" class="ProductLegend" data-legend="">
-<li><button aria-pressed="true" class="LegendButton" data-product="lucid" type="button">Lucid</button></li>
+<li><button aria-pressed="true" class="LegendButton" data-product="haze" type="button">Haze</button></li>
 <li><button aria-pressed="false" class="LegendButton" data-product="volt" type="button">Volt</button></li>
 <li><button aria-pressed="false" class="LegendButton" data-product="synapse" type="button">Synapse Z</button></li>
 <li><button aria-pressed="false" class="LegendButton" data-product="potassium" type="button">Potassium</button></li>
@@ -361,17 +359,17 @@
 </header>
 <p class="LoadFigure" data-load-figure="">
 <span class="FigureLine">
-<strong class="FigureValue"><span data-figure-number="">6</span> seconds</strong>
-<span class="SubjectName" data-product="lucid">Lucid</span>
+<strong class="FigureValue"><span data-figure-number="">1.8</span> seconds</strong>
+<span class="SubjectName" data-product="haze">Haze</span>
 </span>
 </p>
 <figure class="LoadChart">
 <ul aria-label="Seconds to load the same script" class="LoadList" data-load-list="">
-<li class="LoadRow" data-product="lucid" data-seconds="6">
-<span class="LoadName">Lucid</span>
+<li class="LoadRow" data-product="haze" data-seconds="1.8">
+<span class="LoadName">Haze</span>
 <span class="LoadTrack">
 <span class="LoadBar"></span>
-<span class="LoadValue">6s</span>
+<span class="LoadValue">1.8s</span>
 </span>
 </li>
 <li class="LoadRow" data-product="volt" data-seconds="16" tabindex="0">
@@ -405,7 +403,7 @@
 </ol>
 <p class="VisuallyHidden" data-load-status="" role="status"></p>
 </figure>
-<p class="ChartHint" data-load-hint="">Select a bar to compare it with Lucid</p>
+<p class="ChartHint" data-load-hint="">Select a bar to compare it with Haze</p>
 </article>
 </div>
 </div>
@@ -413,81 +411,62 @@
 <section aria-labelledby="PersonaliseTitle" class="Personalise Section" id="Personalise">
 <div class="Container">
 <header class="SectionHeader">
-<h2 class="SectionTitle" data-reveal="soft" id="PersonaliseTitle">Make Lucid yours.</h2>
+<h2 class="SectionTitle" data-reveal="soft" id="PersonaliseTitle">Make Haze yours.</h2>
 </header>
 <div class="PersonaliseGrid" data-reveal-group="">
 <article class="FeatureCard Card" data-reveal="">
-<div aria-label="Twelve Lucid themes: Lucid, Midnight, Paper, Graphite, Ember, Arctic, Obsidian, Sakura, Fjord, Lucid Light, Moss and Rosewood." class="FeatureShot ThemeWall" data-theme-wall="" role="img"></div>
-<h3 class="FeatureTitle">Twelve themes, tuned to you.</h3>
-<p class="FeatureText">Pick a theme, tune the colours and the window glass. Light, dark, and everything in between.</p>
-</article>
-<article class="FeatureCard Card" data-reveal="">
-<figure class="FeatureShot AccountsShot">
-<img alt="The join-a-game panel with two accounts selected and the same-server setting enabled." decoding="async" height="734" loading="lazy" src="assets/images/product/features/accounts.webp" width="680"/>
-<img alt="" class="LightShot" decoding="async" height="1303" loading="lazy" src="assets/images/product/features/accounts-light.webp" width="1207"/>
+<figure class="FeatureShot">
+<img alt="Haze appearance settings with a grid of colour themes and font choices." decoding="async" height="900" loading="lazy" src="assets/images/haze/appearance.webp" width="1440"/>
 </figure>
-<h3 class="FeatureTitle">Every account, one click away.</h3>
-<p class="FeatureText">Paste a game ID, pick your accounts, and join the same server together.</p>
+<h3 class="FeatureTitle">Themes, tuned to you.</h3>
+<p class="FeatureText">Pick a colour theme, change the app font and make Haze look the way you like.</p>
 </article>
 </div>
 </div>
 </section>
-<section aria-labelledby="PricingTitle" class="Pricing Section" id="Pricing">
+<section aria-labelledby="PricingTitle" class="Pricing Section" id="Downloads">
 <div class="Container">
 <header class="SectionHeader">
-<h2 class="SectionTitle" data-reveal="soft" id="PricingTitle">Pick your plan.</h2>
+<h2 class="SectionTitle" data-reveal="soft" id="PricingTitle">Download Haze.</h2>
+<p class="SectionLead" data-reveal="soft">Choose a provider, finish the quick steps and your download starts.</p>
 </header>
 <div class="PlanGrid">
-<article aria-labelledby="WeeklyPlan" class="PlanCard Card" data-plan="weekly">
+<article aria-labelledby="WorkinkPlan" class="PlanCard Card" data-plan="workink">
 <header class="PlanHeader">
-<h3 class="PlanName" id="WeeklyPlan">Weekly</h3>
-<p class="PlanTag">7 days</p>
+<h3 class="PlanName" id="WorkinkPlan">Work.ink</h3>
+<p class="PlanTag">Option 1</p>
 </header>
-<img alt="" class="PlanPiece" decoding="async" height="1428" loading="lazy" src="assets/images/pieces/pawn.webp" width="720"/>
-<p class="PlanPrice">
-<span class="VisuallyHidden">$5.99 USD per 7 days</span>
-<span aria-hidden="true" class="PriceAmount" data-price="">$5.99</span>
-<span aria-hidden="true" class="PricePeriod">/ 7 days</span>
-</p>
-<p class="PlanRate">About $0.86 per day</p>
-<a aria-label="Choose Weekly, $5.99 USD for 7 days" class="Button SecondaryButton WideButton PlanAction" href="resellers_3bc33baf.html">Choose Weekly <span aria-hidden="true">↗</span></a>
-<p class="PlanNote">Full Lucid access for 7 days.</p>
+<img alt="Work.ink logo" class="PlanLogo" decoding="async" height="256" loading="lazy" src="assets/images/partners/workink.png" width="256"/>
+<p class="PlanPrice"><span class="PriceAmount">Free</span></p>
+<p class="PlanRate">Complete a short step on Work.ink to unlock your download.</p>
+<button aria-describedby="DocsStatus" class="Button SecondaryButton WideButton PlanAction" data-coming-soon="" type="button">Download via Work.ink</button>
+<p class="PlanNote">Download link coming soon.</p>
 </article>
-<article aria-labelledby="QuarterlyPlan" class="PlanCard RecommendedPlan Card" data-plan="quarterly">
-<p class="PlanBadge">Best value, save 33%</p>
+<article aria-labelledby="LinkvertisePlan" class="PlanCard Card" data-plan="linkvertise">
 <header class="PlanHeader">
-<h3 class="PlanName" id="QuarterlyPlan">Quarterly</h3>
-<p class="PlanTag">90 days</p>
+<h3 class="PlanName" id="LinkvertisePlan">Linkvertise</h3>
+<p class="PlanTag">Option 2</p>
 </header>
-<img alt="" class="PlanPiece" decoding="async" height="1289" loading="lazy" src="assets/images/pieces/knight.webp" width="720"/>
-<p class="PlanPrice">
-<span class="VisuallyHidden">$39.99 USD per 90 days</span>
-<span aria-hidden="true" class="PriceAmount" data-price="">$39.99</span>
-<span aria-hidden="true" class="PricePeriod">/ 90 days</span>
-</p>
-<p class="PlanRate">About $0.44 per day</p>
-<a aria-label="Choose Quarterly, $39.99 USD for 90 days" class="Button AccentButton WideButton PlanAction" href="resellers_d7030379.html">Choose Quarterly <span aria-hidden="true">↗</span></a>
-<p class="PlanNote">Save $19.98 vs. three Monthly plans.</p>
+<img alt="Linkvertise logo" class="PlanLogo" decoding="async" height="256" loading="lazy" src="assets/images/partners/linkvertise.svg" width="256"/>
+<p class="PlanPrice"><span class="PriceAmount">Free</span></p>
+<p class="PlanRate">Complete a short step on Linkvertise to unlock your download.</p>
+<button aria-describedby="DocsStatus" class="Button SecondaryButton WideButton PlanAction" data-coming-soon="" type="button">Download via Linkvertise</button>
+<p class="PlanNote">Download link coming soon.</p>
 </article>
-<article aria-labelledby="MonthlyPlan" class="PlanCard Card" data-plan="monthly">
+<article aria-labelledby="LootlabsPlan" class="PlanCard Card" data-plan="lootlabs">
 <header class="PlanHeader">
-<h3 class="PlanName" id="MonthlyPlan">Monthly</h3>
-<p class="PlanTag">30 days</p>
+<h3 class="PlanName" id="LootlabsPlan">Lootlabs</h3>
+<p class="PlanTag">Option 3</p>
 </header>
-<img alt="" class="PlanPiece" decoding="async" height="1421" loading="lazy" src="assets/images/pieces/rook.webp" width="720"/>
-<p class="PlanPrice">
-<span class="VisuallyHidden">$19.99 USD per 30 days</span>
-<span aria-hidden="true" class="PriceAmount" data-price="">$19.99</span>
-<span aria-hidden="true" class="PricePeriod">/ 30 days</span>
-</p>
-<p class="PlanRate">About $0.67 per day</p>
-<a aria-label="Choose Monthly, $19.99 USD for 30 days" class="Button SecondaryButton WideButton PlanAction" href="resellers_a46b682e.html">Choose Monthly <span aria-hidden="true">↗</span></a>
-<p class="PlanNote">Full Lucid access for 30 days.</p>
+<img alt="Lootlabs logo" class="PlanLogo" decoding="async" height="256" loading="lazy" src="assets/images/partners/lootlabs.png" width="256"/>
+<p class="PlanPrice"><span class="PriceAmount">Free</span></p>
+<p class="PlanRate">Complete a short step on Lootlabs to unlock your download.</p>
+<button aria-describedby="DocsStatus" class="Button SecondaryButton WideButton PlanAction" data-coming-soon="" type="button">Download via Lootlabs</button>
+<p class="PlanNote">Download link coming soon.</p>
 </article>
 </div>
 <footer class="PricingFooter" data-reveal="fade">
-<p class="PlanIncludes">Every plan includes <strong>the full client</strong>, <strong>2 HWID resets a week</strong> and <strong>every update</strong> while your key is active.</p>
-<p class="PricingNote">Prices in USD. Save 33% compares $39.99 for 90 days with three $19.99 Monthly plans.</p>
+<p class="PlanIncludes">Every download is <strong>free</strong> and includes <strong>every update</strong>.</p>
 </footer>
 </div>
 </section>
@@ -497,97 +476,64 @@
 <h2 class="SectionTitle" data-reveal="soft" id="QuestionsTitle">Questions, answered.</h2>
 <aside aria-labelledby="HelpTitle" class="QuestionsHelp" data-reveal="">
 <h3 id="HelpTitle">Still stuck?</h3>
-<p>Ask in the Lucid Discord and someone from the team will help you out.</p>
-<a class="TextButton" href="discord.html" rel="noopener noreferrer" target="_blank">Ask in Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a>
+<p>Ask in the Haze Discord and someone from the team will help you out.</p>
+<a class="TextButton" href="https://discord.gg/ewNegkuf5X" rel="noopener noreferrer" target="_blank">Ask in Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a>
 </aside>
 </header>
 <ul data-accordion="" data-reveal="fade">
 <li class="QuestionItem" data-state="open">
 <h3>
 <button aria-controls="Answer1" aria-expanded="true" class="QuestionButton" id="Question1" type="button">
-                                    What do I need to run Lucid?
+                                    What do I need to run Haze?
                                     <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
 </button>
 </h3>
 <div aria-labelledby="Question1" class="QuestionAnswer" id="Answer1" role="region">
-<p>A Windows PC. Open your game, open Lucid, and it attaches to the clients that are running.</p>
+<p>A Windows PC. Open your game, open Haze, and it attaches to the clients that are running.</p>
 </div>
 </li>
 <li class="QuestionItem" data-state="closed">
 <h3>
 <button aria-controls="Answer2" aria-expanded="false" class="QuestionButton" id="Question2" type="button">
-                                    How does my key get into Lucid?
+                                    Where do I download Haze?
                                     <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
 </button>
 </h3>
 <div aria-labelledby="Question2" class="QuestionAnswer" id="Answer2" role="region">
-<p>Press Get Lucid, paste your key and download. The app asks for the same key the first time you sign in, then remembers it.</p>
+<p>Press Get Haze and pick Work.ink, Linkvertise or Lootlabs. Finish the short steps and your download starts.</p>
 </div>
 </li>
 <li class="QuestionItem" data-state="closed">
 <h3>
 <button aria-controls="Answer3" aria-expanded="false" class="QuestionButton" id="Question3" type="button">
-                                    What is an HWID reset?
+                                    What happens when the game updates?
                                     <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
 </button>
 </h3>
 <div aria-labelledby="Question3" class="QuestionAnswer" id="Answer3" role="region">
-<p>Your key is tied to one PC. If you move to a new one, reset it from Home, under Manage licence. You get two resets a week.</p>
+<p>Haze checks for updates when it launches, and the Roblox page shows whether the version you have installed is supported.</p>
 </div>
 </li>
 <li class="QuestionItem" data-state="closed">
 <h3>
 <button aria-controls="Answer4" aria-expanded="false" class="QuestionButton" id="Question4" type="button">
-                                    How do I renew my licence?
+                                    Can one script run on several clients?
                                     <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
 </button>
 </h3>
 <div aria-labelledby="Question4" class="QuestionAnswer" id="Answer4" role="region">
-<p>Open Manage licence, paste your new key into the renewal field and select Activate. You can check your remaining days in the same panel.</p>
+<p>Yes. Turn on multi instance, pick the clients you want and Execute runs on every one you select. The rest are left alone.</p>
 </div>
 </li>
 <li class="QuestionItem" data-state="closed">
 <h3>
 <button aria-controls="Answer5" aria-expanded="false" class="QuestionButton" id="Question5" type="button">
-                                    What happens when the game updates?
-                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
-</button>
-</h3>
-<div aria-labelledby="Question5" class="QuestionAnswer" id="Answer5" role="region">
-<p>Lucid checks for updates when it launches, and Home shows whether it works with the build you have before you join a game.</p>
-</div>
-</li>
-<li class="QuestionItem" data-state="closed">
-<h3>
-<button aria-controls="Answer6" aria-expanded="false" class="QuestionButton" id="Question6" type="button">
-                                    Can one script run on several clients?
-                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
-</button>
-</h3>
-<div aria-labelledby="Question6" class="QuestionAnswer" id="Answer6" role="region">
-<p>Yes. Tick the clients you want in the Clients list and Execute runs on every checked one. Unticked clients are left alone.</p>
-</div>
-</li>
-<li class="QuestionItem" data-state="closed">
-<h3>
-<button aria-controls="Answer7" aria-expanded="false" class="QuestionButton" id="Question7" type="button">
                                     Where are my accounts kept?
                                     <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
 </button>
 </h3>
-<div aria-labelledby="Question7" class="QuestionAnswer" id="Answer7" role="region">
-<p>Accounts are stored encrypted on your PC. Lucid never uploads your cookies.</p>
-</div>
-</li>
-<li class="QuestionItem" data-state="closed">
-<h3>
-<button aria-controls="Answer8" aria-expanded="false" class="QuestionButton" id="Question8" type="button">
-                                    Where can I buy a key?
-                                    <svg aria-hidden="true" class="QuestionToggle" viewbox="0 0 20 20"><path d="M10 4v12M4 10h12"></path></svg>
-</button>
-</h3>
-<div aria-labelledby="Question8" class="QuestionAnswer" id="Answer8" role="region">
-<p>Pick a plan on this page, or buy from a verified reseller. Every key works the same way and activates in the app.</p>
+<div aria-labelledby="Question5" class="QuestionAnswer" id="Answer5" role="region">
+<p>Accounts are stored encrypted on your PC. Haze never uploads your cookies.</p>
 </div>
 </li>
 </ul>
@@ -598,10 +544,10 @@
 <img alt="" class="ClosingSky" decoding="async" height="992" loading="lazy" src="assets/images/scenes/night-sky.webp" width="1586"/>
 <div class="ClosingContent" data-reveal-group="">
 <h2 class="ClosingTitle" data-reveal="soft" id="ClosingTitle">Ready when you are.</h2>
-<p class="ClosingCopy" data-reveal="soft">Paste your key and download Lucid for Windows.</p>
+<p class="ClosingCopy" data-reveal="soft">Download Haze for Windows and get scripting.</p>
 <div class="ClosingActions" data-reveal="">
-<a class="Button PrimaryButton LargeButton" data-open-download="" href="#Download">Get Lucid</a>
-<a class="Button GlassButton LargeButton" href="#Pricing">See pricing</a>
+<a class="Button PrimaryButton LargeButton" href="#Downloads">Get Haze</a>
+<a class="Button GlassButton LargeButton" href="https://discord.gg/ewNegkuf5X" rel="noopener noreferrer" target="_blank">Join Discord</a>
 </div>
 </div>
 </div>
@@ -609,69 +555,23 @@
 </main>
 <footer class="SiteFooter">
 <div class="Container FooterInner" data-reveal="fade">
-<a aria-label="Lucid, back to top" class="FooterBrand" href="#Top">
-<img alt="" decoding="async" height="469" loading="lazy" src="assets/images/brand/wordmark.webp" width="1200"/>
+<a aria-label="Haze, back to top" class="FooterBrand" href="#Top">
+<img alt="" class="BrandMark" decoding="async" height="256" loading="lazy" src="assets/images/brand/mark.webp" width="256"/>
+<span class="BrandName">Haze</span>
 </a>
 <nav aria-label="Footer" class="FooterNav">
 <ul class="FooterLinks">
 <li><a class="FooterLink" href="#Features">Features</a></li>
 <li><a class="FooterLink" href="#Performance">Performance</a></li>
-<li><a class="FooterLink" href="#Pricing">Pricing</a></li>
+<li><a class="FooterLink" href="#Downloads">Download</a></li>
 <li><a class="FooterLink" href="#Questions">FAQ</a></li>
 <li><button aria-describedby="DocsStatus" class="FooterLink" data-coming-soon="" type="button">Docs</button></li>
-<li><a class="FooterLink" href="discord.html" rel="noopener noreferrer" target="_blank">Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a></li>
+<li><a class="FooterLink" href="https://discord.gg/ewNegkuf5X" rel="noopener noreferrer" target="_blank">Discord <span aria-hidden="true">↗</span><span class="VisuallyHidden">(opens in a new tab)</span></a></li>
 </ul>
 </nav>
-<p class="FooterNote">© 2026 Lucid</p>
+<p class="FooterNote">© 2026 Haze</p>
 </div>
 </footer>
-<dialog aria-labelledby="LicenceTitle" class="LicenceDialog" data-licence-dialog="" id="LicenceDialog">
-<button aria-label="Close" class="DialogClose" data-licence-close="" type="button">
-<svg aria-hidden="true" height="7" viewbox="0 0 8 7" width="8"><path d="M0.909096 0.140904C0.809573 0.0481681 0.677941 -0.00231796 0.54193 8.17931e-05C0.405919 0.00248154 0.276149 0.0575798 0.17996 0.153769C0.0837712 0.249958 0.028673 0.379728 0.0262732 0.515738C0.0238735 0.651749 0.0743595 0.783382 0.167096 0.882904L2.7711 3.4869L0.167096 6.0909C0.115515 6.13897 0.0741433 6.19693 0.0454489 6.26133C0.0167545 6.32573 0.00132545 6.39525 8.17057e-05 6.46574C-0.00116204 6.53623 0.011805 6.60625 0.0382097 6.67162C0.0646145 6.73699 0.103916 6.79638 0.153769 6.84623C0.203622 6.89608 0.263006 6.93539 0.328377 6.96179C0.393749 6.98819 0.463769 7.00116 0.534262 6.99992C0.604753 6.99867 0.674273 6.98325 0.738672 6.95455C0.803072 6.92586 0.861032 6.88448 0.909096 6.8329L3.5131 4.2289L6.1171 6.8329C6.16516 6.88448 6.22312 6.92586 6.28752 6.95455C6.35192 6.98325 6.42144 6.99867 6.49193 6.99992C6.56242 7.00116 6.63244 6.98819 6.69781 6.96179C6.76319 6.93539 6.82257 6.89608 6.87242 6.84623C6.92228 6.79638 6.96158 6.73699 6.98798 6.67162C7.01439 6.60625 7.02735 6.53623 7.02611 6.46574C7.02487 6.39525 7.00944 6.32573 6.98074 6.26133C6.95205 6.19693 6.91068 6.13897 6.8591 6.0909L4.2551 3.4869L6.8591 0.882904C6.95183 0.783382 7.00232 0.651749 6.99992 0.515738C6.99752 0.379728 6.94242 0.249958 6.84623 0.153769C6.75004 0.0575798 6.62027 0.00248154 6.48426 8.17931e-05C6.34825 -0.00231796 6.21662 0.0481681 6.1171 0.140904L3.5131 2.7449L0.909096 0.140904Z"></path></svg>
-</button>
-<section class="LicenceView" data-licence-view="form">
-<header class="LicenceHeader">
-<img alt="" class="LicenceMark" height="64" src="assets/images/brand/mark.webp" width="64"/>
-<h2 class="LicenceTitle" id="LicenceTitle" tabindex="-1">Verify your key <span class="TitleMuted">to download Lucid.</span></h2>
-</header>
-<form action="/api/site/download" class="LicenceForm" data-licence-form="" id="LicenceForm" method="post" novalidate="">
-<label class="FieldLabel" for="LicenceKey">Licence key</label>
-<span aria-hidden="true" class="KeyCount" data-licence-count="">0/15</span>
-<div class="KeyField" data-licence-field="">
-<svg aria-hidden="true" class="KeyIcon" viewbox="0 0 16 16"><circle cx="5" cy="8" r="2.75"></circle><path d="M7.75 8H14M11.5 8v2.25M13.75 8v1.5"></path></svg>
-<span aria-hidden="true" class="KeyGhost"><span class="GhostTyped" data-licence-typed=""></span><span data-licence-rest="">LUCID-XXXXX-XXXXX-XXXXX</span></span>
-<input aria-describedby="LicenceHint LicenceError" aria-invalid="false" autocapitalize="characters" autocomplete="off" autocorrect="off" class="KeyInput" data-licence-input="" enterkeyhint="go" id="LicenceKey" name="key" placeholder="LUCID-XXXXX-XXXXX-XXXXX" spellcheck="false" type="text"/>
-<button aria-label="Paste key" class="PasteButton" data-licence-paste="" type="button">Paste</button>
-</div>
-<p class="FieldHint" id="LicenceHint">Keys look like LUCID-XXXXX-XXXXX-XXXXX</p>
-<p class="FieldError" data-licence-error="" id="LicenceError" role="alert"></p>
-<div class="LicenceCheck" data-licence-check=""></div>
-</form>
-<div class="LicenceActions">
-<button class="Button SecondaryButton" data-licence-close="" type="button">Cancel</button>
-<button class="Button PrimaryButton SubmitButton" data-licence-submit="" disabled="" form="LicenceForm" type="submit">
-<span class="SubmitLabel">Download</span>
-<svg aria-hidden="true" class="ButtonSpinner" viewbox="0 0 16 16"><circle cx="8" cy="8" pathlength="1" r="6"></circle></svg>
-</button>
-</div>
-<footer class="LicenceFooter">Don’t have a key yet? <a class="TextButton" data-licence-pricing="" href="#Pricing">See pricing <span aria-hidden="true">›</span></a></footer>
-</section>
-<section class="LicenceView SuccessView" data-licence-view="success" hidden="">
-<header class="LicenceHeader">
-<svg aria-hidden="true" class="SuccessCheck" viewbox="0 0 64 64">
-<circle class="TickRing" cx="32" cy="32" pathlength="1" r="30"></circle>
-<path class="TickMark" d="m21 32.5 7.5 7.5L43 25.5" pathlength="1"></path>
-</svg>
-<h2 class="LicenceTitle" id="SuccessTitle" tabindex="-1">You’re all set.</h2>
-<p class="LicenceSummary" data-licence-message="" id="SuccessMessage">Your download is starting. Open Lucid.exe to continue.</p>
-</header>
-<div class="LicenceActions">
-<button class="Button SecondaryButton" data-licence-again="" hidden="" type="button">Download again</button>
-<a class="Button SecondaryButton" data-licence-pricing="" href="#Pricing">See pricing</a>
-<button class="Button PrimaryButton" data-licence-close="" type="button">Done</button>
-</div>
-</section>
-</dialog>
 <div class="Tooltip" hidden="" id="DocsStatus" role="tooltip">Coming soon</div>
 </body>
 </html>

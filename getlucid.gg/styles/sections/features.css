@@ -203,15 +203,15 @@
         grid-column: span 2;
     }
 
-    .LicenceCard {
+    .SettingsCard {
         grid-template-rows: minmax(var(--StageHeight), 1fr) auto auto;
     }
 
-    .LicenceCard .FeatureShot {
+    .SettingsCard .FeatureShot {
         container-type: size;
     }
 
-    .LicenceCard .FeatureShot > img {
+    .SettingsCard .FeatureShot > img {
         width: max(100%, 149cqh);
         max-width: none;
     }

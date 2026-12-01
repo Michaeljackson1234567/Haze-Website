@@ -68,14 +68,14 @@
         });
     });
 
-    if (!window.Lucid) {
+    if (!window.Haze) {
         cards.forEach(enter);
         return;
     }
 
-    if (!window.Lucid.reducedMotion.matches) {
+    if (!window.Haze.reducedMotion.matches) {
         document.querySelectorAll('[data-price]').forEach(buildOdometer);
     }
 
-    window.Lucid.whenVisible(cards, enter, { threshold: 0.25 });
+    window.Haze.whenVisible(cards, enter, { threshold: 0.25 });
 })();

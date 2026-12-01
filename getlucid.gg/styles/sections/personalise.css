@@ -141,7 +141,8 @@
 
 @media (min-width: 48rem) {
     .PersonaliseGrid {
-        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+        grid-template-columns: minmax(0, 46rem);
+        justify-content: center;
     }
 }
 

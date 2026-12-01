@@ -1,7 +1,7 @@
 document.documentElement.classList.add('MotionReady');
 
 window.setTimeout(() => {
-    if (!window.Lucid) {
+    if (!window.Haze) {
         document.documentElement.classList.remove('MotionReady');
     }
     document.querySelectorAll('[data-hero]:not([data-state])').forEach(hero => {

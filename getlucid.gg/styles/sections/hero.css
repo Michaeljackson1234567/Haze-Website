@@ -104,8 +104,24 @@
     color: var(--SkyInk);
 }
 
-.HeroWordmark {
-    width: var(--WordmarkWidth);
+.HeroLockup {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--WordmarkWidth) * 0.04);
+    height: calc(var(--WordmarkWidth) * 0.391);
+}
+
+.HeroMark {
+    width: auto;
+    height: 100%;
+}
+
+.HeroName {
+    font-size: calc(var(--WordmarkWidth) * 0.34);
+    font-weight: 650;
+    letter-spacing: -0.035em;
+    line-height: 1;
 }
 
 .HeroTagline {

@@ -1,6 +1,6 @@
 (() => {
     const scene = document.querySelector('[data-board]');
-    if (!scene || !window.Lucid) {
+    if (!scene || !window.Haze) {
         return;
     }
 
@@ -14,13 +14,13 @@
         square.style.setProperty('--TileOrder', String(index));
     });
 
-    if (Lucid.reducedMotion.matches || !squares.length) {
+    if (Haze.reducedMotion.matches || !squares.length) {
         return;
     }
 
     scene.dataset.state = 'waiting';
 
-    Lucid.whenVisible(scene, () => {
+    Haze.whenVisible(scene, () => {
         scene.dataset.state = 'visible';
     }, { threshold: 0.35 });
 })();

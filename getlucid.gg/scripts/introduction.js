@@ -1,6 +1,6 @@
 (() => {
     const section = document.querySelector('[data-statement]');
-    if (!section || !window.Lucid || Lucid.reducedMotion.matches) {
+    if (!section || !window.Haze || Haze.reducedMotion.matches) {
         return;
     }
 

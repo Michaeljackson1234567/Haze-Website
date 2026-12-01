@@ -1,5 +1,5 @@
-window.LucidConfig = {
+window.HazeConfig = {
     installerUrl: '',
     verifyUrl: '',
-    discordUrl: 'https://discord.gg/getlucid'
+    discordUrl: 'https://discord.gg/ewNegkuf5X'
 };

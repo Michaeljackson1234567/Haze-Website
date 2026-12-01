@@ -20,7 +20,7 @@
         Features: 'Introduction',
         Performance: 'Introduction',
         Personalise: 'Introduction',
-        Pricing: 'Pricing',
+        Downloads: 'Downloads',
         Questions: 'Questions'
     };
 

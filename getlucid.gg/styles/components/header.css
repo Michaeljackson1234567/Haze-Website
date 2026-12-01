@@ -119,9 +119,21 @@ body:has(.Hero) .SiteHeader[data-state="top"] {
         visibility var(--EdgeFade) var(--EdgeDelay);
 }
 
+.HeaderBrand {
+    gap: 0.5rem;
+}
+
+.HeaderBrand .BrandName {
+    font-size: 1.125rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    color: var(--SkyInk, #fff);
+}
+
 .HeaderBrand img {
     width: auto;
-    height: 1.125rem;
+    height: 1.25rem;
     transition: opacity var(--DurationBase) var(--EaseOut);
 }
 

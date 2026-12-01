@@ -146,7 +146,7 @@
         });
     }
 
-    window.Lucid = {
+    window.Haze = {
         root,
         easing,
         tween,
